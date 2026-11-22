@@ -1,0 +1,9 @@
+{
+  "number": 84,
+  "id": "BrothersInArms",
+  "name": "并肩而战",
+  "file": "84-BrothersInArms.png",
+  "source": "generated-image/exec-18b38b45-7b3c-45df-b69e-36b4274c0349.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

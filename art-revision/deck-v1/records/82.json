@@ -1,0 +1,9 @@
+{
+  "number": 82,
+  "id": "FieldRepair",
+  "name": "协同修缮",
+  "file": "82-FieldRepair.png",
+  "source": "generated-image/exec-127ab1f3-a332-44a3-9c83-156b385e8877.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

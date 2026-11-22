@@ -1,0 +1,9 @@
+{
+  "number": 64,
+  "id": "MasterworkArm",
+  "name": "机械铠杰作",
+  "file": "64-MasterworkArm.png",
+  "source": "generated-image/exec-e3e6650d-55b5-4eee-a471-91eec9d2c621.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

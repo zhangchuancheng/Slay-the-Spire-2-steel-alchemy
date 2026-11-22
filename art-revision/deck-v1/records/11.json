@@ -1,0 +1,9 @@
+{
+  "number": 11,
+  "id": "JointLock",
+  "name": "关节锁",
+  "file": "11-JointLock.png",
+  "source": "generated-image/exec-9fb7c54e-6c0a-4e19-bcfb-89314343ea2b.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

@@ -1,0 +1,9 @@
+{
+  "number": 44,
+  "id": "SeismicReversal",
+  "name": "震地逆转",
+  "file": "44-SeismicReversal.png",
+  "source": "generated-image/exec-0fb9ef37-279b-4ca2-a67f-79de1d4fdd07.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

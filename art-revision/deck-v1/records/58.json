@@ -1,0 +1,9 @@
+{
+  "number": 58,
+  "id": "ForbiddenExchange",
+  "name": "禁忌交换",
+  "file": "58-ForbiddenExchange.png",
+  "source": "generated-image/exec-2a80bd4f-e754-4561-9550-6685b2bea2ce.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

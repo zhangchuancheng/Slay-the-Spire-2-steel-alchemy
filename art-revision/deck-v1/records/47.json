@@ -1,0 +1,9 @@
+{
+  "number": 47,
+  "id": "EfficientHands",
+  "name": "熟练双手",
+  "file": "47-EfficientHands.png",
+  "source": "generated-image/exec-fbbef20c-f28e-4cad-b1af-ea7bca89772a.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

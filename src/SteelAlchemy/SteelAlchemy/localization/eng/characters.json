@@ -1,0 +1,16 @@
+{
+  "STEELALCHEMY-EDWARD.title": "Edward",
+  "STEELALCHEMY-EDWARD.titleObject": "Edward",
+  "STEELALCHEMY-EDWARD.description": "The Fullmetal Alchemist.\nDecompose cards for Material, then Transmute it into weapons and walls.",
+  "STEELALCHEMY-EDWARD.pronounObject": "him",
+  "STEELALCHEMY-EDWARD.pronounSubject": "he",
+  "STEELALCHEMY-EDWARD.pronounPossessive": "his",
+  "STEELALCHEMY-EDWARD.possessiveAdjective": "his",
+  "STEELALCHEMY-EDWARD.aromaPrinciple": "Steel and chalk",
+  "STEELALCHEMY-EDWARD.banter.alive.endTurnPing": "Ready when you are.",
+  "STEELALCHEMY-EDWARD.banter.dead.endTurnPing": "Not over yet...",
+  "STEELALCHEMY-EDWARD.eventDeathPrevention": "One last transmutation!",
+  "STEELALCHEMY-EDWARD.goldMonologue": "We still need travel money.",
+  "STEELALCHEMY-EDWARD.cardsModifierTitle": "Edwards Cards",
+  "STEELALCHEMY-EDWARD.cardsModifierDescription": "Use Edwards card pool."
+}

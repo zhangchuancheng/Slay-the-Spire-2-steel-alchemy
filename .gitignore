@@ -1,0 +1,8 @@
+.godot/
+bin/
+obj/
+local.props
+*.user
+*.log
+artifacts/
+node_modules/

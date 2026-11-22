@@ -1,0 +1,9 @@
+{
+  "number": 43,
+  "id": "GuardedExchange",
+  "name": "防守交换",
+  "file": "43-GuardedExchange.png",
+  "source": "generated-image/exec-a682d912-0d84-4606-a31d-13f030122956.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

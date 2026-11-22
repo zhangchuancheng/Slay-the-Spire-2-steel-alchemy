@@ -1,0 +1,24 @@
+{
+  "expected_card_count": 84,
+  "png_count": 84,
+  "distinct_sha256_count": 84,
+  "dimensions": "1448 x 1086",
+  "format": "PNG",
+  "source_copy_hash_checks_passed": 84,
+  "approved_references_preserved": [
+    1,
+    2
+  ],
+  "new_images": 82,
+  "corrected_arm_identity": [
+    18,
+    65,
+    79
+  ],
+  "workshop_scene_revision": 56,
+  "visual_review": "Images reviewed individually for style, composition, obvious anatomy/arm-identity defects, and absence of added image numbering. This is visual review, not a guarantee of flawless drawing.",
+  "numbering": "External labels and filenames only; no numbering composited into PNG pixels.",
+  "tool_mode": "Built-in image_gen, supplied approved images as references.",
+  "deployment": "Art deliverables only; not packed into game resources or tested in the game.",
+  "verified_at": "2026-11-15T20:47:31.4833786+08:00"
+}

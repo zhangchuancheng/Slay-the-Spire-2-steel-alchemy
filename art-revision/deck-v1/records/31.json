@@ -1,0 +1,9 @@
+{
+  "number": 31,
+  "id": "CrossCounter",
+  "name": "交叉反击",
+  "file": "31-CrossCounter.png",
+  "source": "generated-image/exec-8a1da181-e917-44c1-ae9a-5224d2f07ee4.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

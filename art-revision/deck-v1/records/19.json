@@ -1,0 +1,9 @@
+{
+  "number": 19,
+  "id": "ScrapGathering",
+  "name": "搜集废料",
+  "file": "19-ScrapGathering.png",
+  "source": "generated-image/exec-0819f278-e1b5-4429-b6e2-8fe666e7ac5a.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

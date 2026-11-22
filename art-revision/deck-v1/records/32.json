@@ -1,0 +1,9 @@
+{
+  "number": 32,
+  "id": "MagneticVolley",
+  "name": "金属弹幕",
+  "file": "32-MagneticVolley.png",
+  "source": "generated-image/exec-882c2491-456c-4d38-80a1-ac0e8f0bb219.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

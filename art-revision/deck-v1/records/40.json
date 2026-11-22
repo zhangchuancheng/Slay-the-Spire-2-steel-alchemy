@@ -1,0 +1,9 @@
+{
+  "number": 40,
+  "id": "StonePillars",
+  "name": "支撑石柱",
+  "file": "40-StonePillars.png",
+  "source": "generated-image/exec-410f5fbf-8959-41c4-9f87-23e6fea4c072.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "SteelAlchemy",
+  "name": "钢之炼金术师 · 爱德华 / Steel Alchemy",
+  "author": "SteelAlchemy Project",
+  "description": "Play Edward Elric. Decompose cards into Material and Transmute weapons, walls and new possibilities. 72 core cards, 12 relics and 3 potions. 中英双语。",
+  "version": "0.1.0",
+  "min_game_version": "0.113.1",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [
+    {"id": "BaseLib", "min_version": "3.4.8"}
+  ],
+  "affects_gameplay": true
+}

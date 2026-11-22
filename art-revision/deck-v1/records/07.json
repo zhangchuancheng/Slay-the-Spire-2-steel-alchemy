@@ -1,0 +1,9 @@
+{
+  "number": 7,
+  "id": "RivetShot",
+  "name": "铆钉射击",
+  "file": "07-RivetShot.png",
+  "source": "generated-image/exec-1c8fdc61-8e9a-4e1b-a9b1-a14bf5b1af92.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

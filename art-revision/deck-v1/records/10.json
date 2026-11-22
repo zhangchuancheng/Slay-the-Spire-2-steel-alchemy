@@ -1,0 +1,9 @@
+{
+  "number": 10,
+  "id": "SweepingChain",
+  "name": "锁链横扫",
+  "file": "10-SweepingChain.png",
+  "source": "generated-image/exec-f3693759-555c-4318-a02b-9a5c76b5d0cc.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

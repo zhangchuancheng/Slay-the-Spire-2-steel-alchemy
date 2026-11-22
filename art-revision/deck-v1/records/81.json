@@ -1,0 +1,9 @@
+{
+  "number": 81,
+  "id": "SharedBlueprint",
+  "name": "共享蓝图",
+  "file": "81-SharedBlueprint.png",
+  "source": "generated-image/exec-e17de1aa-7db6-4e34-850c-7a316a42a336.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

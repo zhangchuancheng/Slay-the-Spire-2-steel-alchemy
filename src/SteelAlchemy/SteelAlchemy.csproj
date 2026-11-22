@@ -1,0 +1,31 @@
+<Project Sdk="Godot.NET.Sdk/4.5.1">
+  <Import Project="local.props" Condition="Exists('local.props')" />
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GodotDisabledSourceGenerators>GodotPluginsInitializer</GodotDisabledSourceGenerators>
+    <Sts2DataDir>$(Sts2Path)/data_sts2_windows_x86_64</Sts2DataDir>
+    <ModsPath>$(MSBuildProjectDirectory)/../../artifacts/mods/</ModsPath>
+    <NoWarn>$(NoWarn);MSB3270</NoWarn>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <Version>0.1.0</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Core/**/*.cs;Game/**/*.cs;Generated/**/*.cs" />
+    <EmbeddedResource Include="Generated/catalogue.json" LogicalName="SteelAlchemy.Catalogue" />
+    <Reference Include="sts2"><HintPath>$(Sts2DataDir)/sts2.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(Sts2DataDir)/0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <PackageReference Include="Alchyr.Sts2.BaseLib" Version="3.4.8" PrivateAssets="All" />
+  </ItemGroup>
+  <PropertyGroup Condition="'$(SteelQa)' == 'true'"><DefineConstants>$(DefineConstants);STEEL_QA</DefineConstants></PropertyGroup>
+  <ItemGroup Condition="'$(SteelQa)' == 'true'"><Compile Include="Quality/**/*.cs" /></ItemGroup>
+  <Target Name="CheckGameReferences" BeforeTargets="ResolveReferences">
+    <Error Condition="!Exists('$(Sts2DataDir)/sts2.dll')" Text="Game assembly missing. Set Sts2Path in local.props to the installed Slay the Spire 2 folder." />
+  </Target>
+  <Target Name="StageMod" AfterTargets="Build">
+    <MakeDir Directories="$(ModsPath)SteelAlchemy" />
+    <Copy SourceFiles="$(TargetPath);SteelAlchemy.json" DestinationFolder="$(ModsPath)SteelAlchemy" />
+  </Target>
+</Project>

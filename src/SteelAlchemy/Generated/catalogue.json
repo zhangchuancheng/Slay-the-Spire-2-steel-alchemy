@@ -1,0 +1,3331 @@
+{
+  "cards": [
+    {
+      "id": "AutomailStrike",
+      "name": {
+        "zhs": "机械铠打击",
+        "eng": "Automail Strike"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Attack",
+      "rarity": "Basic",
+      "archetype": "shared",
+      "target": "Enemy",
+      "effects": [
+        {
+          "op": "damage",
+          "amount": [
+            6,
+            9
+          ]
+        }
+      ],
+      "strike": true,
+      "description": {
+        "zhs": "造成{V0:diff()}点伤害。",
+        "eng": "Deal {V0:diff()} damage."
+      }
+    },
+    {
+      "id": "StoneGuard",
+      "name": {
+        "zhs": "石壁防御",
+        "eng": "Stone Guard"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Basic",
+      "archetype": "shared",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "block",
+          "amount": [
+            5,
+            8
+          ]
+        }
+      ],
+      "defend": true,
+      "description": {
+        "zhs": "获得{V0:diff()}点格挡。",
+        "eng": "Gain {V0:diff()} Block."
+      }
+    },
+    {
+      "id": "Deconstruct",
+      "name": {
+        "zhs": "分解",
+        "eng": "Deconstruct"
+      },
+      "cost": [
+        0,
+        0
+      ],
+      "type": "Skill",
+      "rarity": "Basic",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "decompose",
+          "amount": [
+            1,
+            2
+          ]
+        }
+      ],
+      "description": {
+        "zhs": "[gold]分解[/gold]最多{V0:diff()}张其他手牌。",
+        "eng": "[gold]Decompose[/gold] up to {V0:diff()} other cards in your hand."
+      }
+    },
+    {
+      "id": "QuickTransmute",
+      "name": {
+        "zhs": "瞬间炼成",
+        "eng": "Quick Transmute"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Attack",
+      "rarity": "Basic",
+      "archetype": "shared",
+      "target": "Enemy",
+      "effects": [
+        {
+          "op": "damage",
+          "amount": [
+            7,
+            10
+          ]
+        }
+      ],
+      "transmute": {
+        "cost": [
+          1,
+          1
+        ],
+        "effects": [
+          {
+            "op": "block",
+            "amount": [
+              5,
+              7
+            ]
+          }
+        ]
+      },
+      "description": {
+        "zhs": "造成{V0:diff()}点伤害。\n[gold]炼成 {Forge:diff()}[/gold]：获得{T0:diff()}点格挡。",
+        "eng": "Deal {V0:diff()} damage.\n[gold]Transmute {Forge:diff()}[/gold]: Gain {T0:diff()} Block."
+      }
+    },
+    {
+      "id": "MetalJab",
+      "name": {
+        "zhs": "钢铁直拳",
+        "eng": "Metal Jab"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Attack",
+      "rarity": "Common",
+      "archetype": "automail",
+      "target": "Enemy",
+      "effects": [
+        {
+          "op": "damage",
+          "amount": [
+            7,
+            10
+          ]
+        },
+        {
+          "op": "material",
+          "amount": [
+            1,
+            1
+          ]
+        }
+      ],
+      "description": {
+        "zhs": "造成{V0:diff()}点伤害。\n获得{V1:diff()}材料。",
+        "eng": "Deal {V0:diff()} damage.\nGain {V1:diff()} Material."
+      }
+    },
+    {
+      "id": "ElbowDrive",
+      "name": {
+        "zhs": "双重肘击",
+        "eng": "Elbow Drive"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Attack",
+      "rarity": "Common",
+      "archetype": "automail",
+      "target": "Enemy",
+      "effects": [
+        {
+          "op": "damage",
+          "amount": [
+            5,
+            7
+          ],
+          "hits": 2
+        }
+      ],
+      "description": {
+        "zhs": "造成{V0:diff()}点伤害，共2次。",
+        "eng": "Deal {V0:diff()} damage 2 times."
+      }
+    },
+    {
+      "id": "RivetShot",
+      "name": {
+        "zhs": "铆钉射击",
+        "eng": "Rivet Shot"
+      },
+      "cost": [
+        0,
+        0
+      ],
+      "type": "Attack",
+      "rarity": "Common",
+      "archetype": "automail",
+      "target": "Enemy",
+      "effects": [
+        {
+          "op": "damage",
+          "amount": [
+            3,
+            5
+          ]
+        }
+      ],
+      "transmute": {
+        "cost": [
+          1,
+          1
+        ],
+        "effects": [
+          {
+            "op": "vulnerable",
+            "amount": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "description": {
+        "zhs": "造成{V0:diff()}点伤害。\n[gold]炼成 {Forge:diff()}[/gold]：给予{T0:diff()}层易伤。",
+        "eng": "Deal {V0:diff()} damage.\n[gold]Transmute {Forge:diff()}[/gold]: Apply {T0:diff()} Vulnerable."
+      }
+    },
+    {
+      "id": "RecastBlade",
+      "name": {
+        "zhs": "重铸刃锋",
+        "eng": "Recast Blade"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Attack",
+      "rarity": "Common",
+      "archetype": "automail",
+      "target": "Enemy",
+      "effects": [
+        {
+          "op": "damage",
+          "amount": [
+            9,
+            12
+          ]
+        }
+      ],
+      "transmute": {
+        "cost": [
+          2,
+          2
+        ],
+        "effects": [
+          {
+            "op": "damage",
+            "amount": [
+              6,
+              9
+            ]
+          }
+        ]
+      },
+      "description": {
+        "zhs": "造成{V0:diff()}点伤害。\n[gold]炼成 {Forge:diff()}[/gold]：造成{T0:diff()}点伤害。",
+        "eng": "Deal {V0:diff()} damage.\n[gold]Transmute {Forge:diff()}[/gold]: Deal {T0:diff()} damage."
+      }
+    },
+    {
+      "id": "GroundSpike",
+      "name": {
+        "zhs": "地刺",
+        "eng": "Ground Spike"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Attack",
+      "rarity": "Common",
+      "archetype": "bulwark",
+      "target": "Enemy",
+      "effects": [
+        {
+          "op": "damage",
+          "amount": [
+            8,
+            11
+          ]
+        }
+      ],
+      "transmute": {
+        "cost": [
+          1,
+          1
+        ],
+        "effects": [
+          {
+            "op": "weak",
+            "amount": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "description": {
+        "zhs": "造成{V0:diff()}点伤害。\n[gold]炼成 {Forge:diff()}[/gold]：给予{T0:diff()}层虚弱。",
+        "eng": "Deal {V0:diff()} damage.\n[gold]Transmute {Forge:diff()}[/gold]: Apply {T0:diff()} Weak."
+      }
+    },
+    {
+      "id": "SweepingChain",
+      "name": {
+        "zhs": "锁链横扫",
+        "eng": "Sweeping Chain"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Attack",
+      "rarity": "Common",
+      "archetype": "automail",
+      "target": "AllEnemies",
+      "effects": [
+        {
+          "op": "damageAll",
+          "amount": [
+            5,
+            8
+          ]
+        }
+      ],
+      "transmute": {
+        "cost": [
+          2,
+          2
+        ],
+        "effects": [
+          {
+            "op": "damageAll",
+            "amount": [
+              4,
+              6
+            ]
+          }
+        ]
+      },
+      "description": {
+        "zhs": "对所有敌人造成{V0:diff()}点伤害。\n[gold]炼成 {Forge:diff()}[/gold]：对所有敌人造成{T0:diff()}点伤害。",
+        "eng": "Deal {V0:diff()} damage to ALL enemies.\n[gold]Transmute {Forge:diff()}[/gold]: Deal {T0:diff()} damage to ALL enemies."
+      }
+    },
+    {
+      "id": "JointLock",
+      "name": {
+        "zhs": "关节锁",
+        "eng": "Joint Lock"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Attack",
+      "rarity": "Common",
+      "archetype": "bulwark",
+      "target": "Enemy",
+      "effects": [
+        {
+          "op": "damage",
+          "amount": [
+            6,
+            8
+          ]
+        },
+        {
+          "op": "weak",
+          "amount": [
+            1,
+            2
+          ]
+        }
+      ],
+      "description": {
+        "zhs": "造成{V0:diff()}点伤害。\n给予{V1:diff()}层虚弱。",
+        "eng": "Deal {V0:diff()} damage.\nApply {V1:diff()} Weak."
+      }
+    },
+    {
+      "id": "MeasuredPunch",
+      "name": {
+        "zhs": "试探一拳",
+        "eng": "Measured Punch"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Attack",
+      "rarity": "Common",
+      "archetype": "shared",
+      "target": "Enemy",
+      "effects": [
+        {
+          "op": "damage",
+          "amount": [
+            7,
+            10
+          ]
+        },
+        {
+          "op": "draw",
+          "amount": [
+            1,
+            1
+          ]
+        }
+      ],
+      "description": {
+        "zhs": "造成{V0:diff()}点伤害。\n抽{V1:diff()}张牌。",
+        "eng": "Deal {V0:diff()} damage.\nDraw {V1:diff()} cards."
+      }
+    },
+    {
+      "id": "SparePlating",
+      "name": {
+        "zhs": "备用装甲",
+        "eng": "Spare Plating"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Common",
+      "archetype": "bulwark",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "block",
+          "amount": [
+            6,
+            9
+          ]
+        },
+        {
+          "op": "material",
+          "amount": [
+            1,
+            1
+          ]
+        }
+      ],
+      "description": {
+        "zhs": "获得{V0:diff()}点格挡。\n获得{V1:diff()}材料。",
+        "eng": "Gain {V0:diff()} Block.\nGain {V1:diff()} Material."
+      }
+    },
+    {
+      "id": "StoneRampart",
+      "name": {
+        "zhs": "石造壁垒",
+        "eng": "Stone Rampart"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Common",
+      "archetype": "bulwark",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "block",
+          "amount": [
+            8,
+            11
+          ]
+        }
+      ],
+      "transmute": {
+        "cost": [
+          2,
+          2
+        ],
+        "effects": [
+          {
+            "op": "block",
+            "amount": [
+              6,
+              9
+            ]
+          }
+        ]
+      },
+      "description": {
+        "zhs": "获得{V0:diff()}点格挡。\n[gold]炼成 {Forge:diff()}[/gold]：获得{T0:diff()}点格挡。",
+        "eng": "Gain {V0:diff()} Block.\n[gold]Transmute {Forge:diff()}[/gold]: Gain {T0:diff()} Block."
+      }
+    },
+    {
+      "id": "Brace",
+      "name": {
+        "zhs": "稳住重心",
+        "eng": "Brace"
+      },
+      "cost": [
+        0,
+        0
+      ],
+      "type": "Skill",
+      "rarity": "Common",
+      "archetype": "bulwark",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "block",
+          "amount": [
+            4,
+            7
+          ]
+        }
+      ],
+      "exhaust": true,
+      "description": {
+        "zhs": "获得{V0:diff()}点格挡。\n[gold]消耗。[/gold]",
+        "eng": "Gain {V0:diff()} Block.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "Patchwork",
+      "name": {
+        "zhs": "就地修补",
+        "eng": "Patchwork"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Common",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "block",
+          "amount": [
+            5,
+            8
+          ]
+        },
+        {
+          "op": "decompose",
+          "amount": [
+            1,
+            1
+          ]
+        }
+      ],
+      "description": {
+        "zhs": "获得{V0:diff()}点格挡。\n[gold]分解[/gold]最多{V1:diff()}张其他手牌。",
+        "eng": "Gain {V0:diff()} Block.\n[gold]Decompose[/gold] up to {V1:diff()} other cards in your hand."
+      }
+    },
+    {
+      "id": "EmergencyWall",
+      "name": {
+        "zhs": "紧急筑墙",
+        "eng": "Emergency Wall"
+      },
+      "cost": [
+        2,
+        2
+      ],
+      "type": "Skill",
+      "rarity": "Common",
+      "archetype": "bulwark",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "block",
+          "amount": [
+            14,
+            18
+          ]
+        }
+      ],
+      "transmute": {
+        "cost": [
+          2,
+          2
+        ],
+        "effects": [
+          {
+            "op": "blockNextTurn",
+            "amount": [
+              6,
+              9
+            ]
+          }
+        ]
+      },
+      "description": {
+        "zhs": "获得{V0:diff()}点格挡。\n[gold]炼成 {Forge:diff()}[/gold]：下回合开始时获得{T0:diff()}点格挡。",
+        "eng": "Gain {V0:diff()} Block.\n[gold]Transmute {Forge:diff()}[/gold]: Gain {T0:diff()} Block at the start of your next turn."
+      }
+    },
+    {
+      "id": "ReadTheGrain",
+      "name": {
+        "zhs": "辨识纹理",
+        "eng": "Read the Grain"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Common",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "draw",
+          "amount": [
+            2,
+            3
+          ]
+        }
+      ],
+      "description": {
+        "zhs": "抽{V0:diff()}张牌。",
+        "eng": "Draw {V0:diff()} cards."
+      }
+    },
+    {
+      "id": "ScrapGathering",
+      "name": {
+        "zhs": "搜集废料",
+        "eng": "Scrap Gathering"
+      },
+      "cost": [
+        0,
+        0
+      ],
+      "type": "Skill",
+      "rarity": "Common",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "material",
+          "amount": [
+            2,
+            3
+          ]
+        }
+      ],
+      "exhaust": true,
+      "description": {
+        "zhs": "获得{V0:diff()}材料。\n[gold]消耗。[/gold]",
+        "eng": "Gain {V0:diff()} Material.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "BreakDown",
+      "name": {
+        "zhs": "拆解结构",
+        "eng": "Break Down"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Common",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "decompose",
+          "amount": [
+            2,
+            2
+          ]
+        },
+        {
+          "op": "draw",
+          "amount": [
+            1,
+            2
+          ]
+        }
+      ],
+      "description": {
+        "zhs": "[gold]分解[/gold]最多{V0:diff()}张其他手牌。\n抽{V1:diff()}张牌。",
+        "eng": "[gold]Decompose[/gold] up to {V0:diff()} other cards in your hand.\nDraw {V1:diff()} cards."
+      }
+    },
+    {
+      "id": "ExchangeNotes",
+      "name": {
+        "zhs": "交换笔记",
+        "eng": "Exchange Notes"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Common",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "draw",
+          "amount": [
+            2,
+            2
+          ]
+        },
+        {
+          "op": "decompose",
+          "amount": [
+            1,
+            2
+          ]
+        }
+      ],
+      "description": {
+        "zhs": "抽{V0:diff()}张牌。\n[gold]分解[/gold]最多{V1:diff()}张其他手牌。",
+        "eng": "Draw {V0:diff()} cards.\n[gold]Decompose[/gold] up to {V1:diff()} other cards in your hand."
+      }
+    },
+    {
+      "id": "PocketTools",
+      "name": {
+        "zhs": "随身工具",
+        "eng": "Pocket Tools"
+      },
+      "cost": [
+        0,
+        0
+      ],
+      "type": "Skill",
+      "rarity": "Common",
+      "archetype": "shared",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "create",
+          "amount": [
+            1,
+            2
+          ],
+          "id": "Spanner"
+        }
+      ],
+      "exhaust": true,
+      "description": {
+        "zhs": "将{V0:diff()}张[gold]维修扳手[/gold]加入手牌。\n[gold]消耗。[/gold]",
+        "eng": "Add {V0:diff()} [gold]Spanner[/gold] to your hand.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "TemperedEdge",
+      "name": {
+        "zhs": "淬火刃口",
+        "eng": "Tempered Edge"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Common",
+      "archetype": "automail",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "vigor",
+          "amount": [
+            6,
+            9
+          ]
+        }
+      ],
+      "transmute": {
+        "cost": [
+          1,
+          1
+        ],
+        "effects": [
+          {
+            "op": "draw",
+            "amount": [
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "description": {
+        "zhs": "获得{V0:diff()}点活力。\n[gold]炼成 {Forge:diff()}[/gold]：抽{T0:diff()}张牌。",
+        "eng": "Gain {V0:diff()} Vigor.\n[gold]Transmute {Forge:diff()}[/gold]: Draw {T0:diff()} cards."
+      }
+    },
+    {
+      "id": "RapidCasting",
+      "name": {
+        "zhs": "快速铸造",
+        "eng": "Rapid Casting"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Common",
+      "archetype": "automail",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "create",
+          "amount": [
+            1,
+            2
+          ],
+          "id": "AlchemyBlade"
+        }
+      ],
+      "transmute": {
+        "cost": [
+          1,
+          1
+        ],
+        "effects": [
+          {
+            "op": "block",
+            "amount": [
+              4,
+              6
+            ]
+          }
+        ]
+      },
+      "description": {
+        "zhs": "将{V0:diff()}张[gold]炼成短刃[/gold]加入手牌。\n[gold]炼成 {Forge:diff()}[/gold]：获得{T0:diff()}点格挡。",
+        "eng": "Add {V0:diff()} [gold]Alchemy Blade[/gold] to your hand.\n[gold]Transmute {Forge:diff()}[/gold]: Gain {T0:diff()} Block."
+      }
+    },
+    {
+      "id": "ShieldMold",
+      "name": {
+        "zhs": "盾牌铸模",
+        "eng": "Shield Mold"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Common",
+      "archetype": "bulwark",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "create",
+          "amount": [
+            1,
+            2
+          ],
+          "id": "AlchemyBuckler"
+        }
+      ],
+      "description": {
+        "zhs": "将{V0:diff()}张[gold]炼成圆盾[/gold]加入手牌。",
+        "eng": "Add {V0:diff()} [gold]Alchemy Buckler[/gold] to your hand."
+      }
+    },
+    {
+      "id": "StoneShard",
+      "name": {
+        "zhs": "石片投掷",
+        "eng": "Stone Shard"
+      },
+      "cost": [
+        0,
+        0
+      ],
+      "type": "Attack",
+      "rarity": "Common",
+      "archetype": "cycle",
+      "target": "Enemy",
+      "effects": [
+        {
+          "op": "damage",
+          "amount": [
+            4,
+            6
+          ]
+        },
+        {
+          "op": "material",
+          "amount": [
+            1,
+            1
+          ]
+        }
+      ],
+      "exhaust": true,
+      "description": {
+        "zhs": "造成{V0:diff()}点伤害。\n获得{V1:diff()}材料。\n[gold]消耗。[/gold]",
+        "eng": "Deal {V0:diff()} damage.\nGain {V1:diff()} Material.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "GoodFooting",
+      "name": {
+        "zhs": "有利地形",
+        "eng": "Good Footing"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Common",
+      "archetype": "bulwark",
+      "target": "Enemy",
+      "effects": [
+        {
+          "op": "block",
+          "amount": [
+            6,
+            9
+          ]
+        },
+        {
+          "op": "weak",
+          "amount": [
+            1,
+            1
+          ]
+        }
+      ],
+      "transmute": {
+        "cost": [
+          1,
+          1
+        ],
+        "effects": [
+          {
+            "op": "block",
+            "amount": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "description": {
+        "zhs": "获得{V0:diff()}点格挡。\n给予{V1:diff()}层虚弱。\n[gold]炼成 {Forge:diff()}[/gold]：获得{T0:diff()}点格挡。",
+        "eng": "Gain {V0:diff()} Block.\nApply {V1:diff()} Weak.\n[gold]Transmute {Forge:diff()}[/gold]: Gain {T0:diff()} Block."
+      }
+    },
+    {
+      "id": "SecondThought",
+      "name": {
+        "zhs": "换个思路",
+        "eng": "Second Thought"
+      },
+      "cost": [
+        0,
+        0
+      ],
+      "type": "Skill",
+      "rarity": "Common",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "draw",
+          "amount": [
+            1,
+            2
+          ]
+        },
+        {
+          "op": "decompose",
+          "amount": [
+            1,
+            1
+          ]
+        }
+      ],
+      "exhaust": true,
+      "description": {
+        "zhs": "抽{V0:diff()}张牌。\n[gold]分解[/gold]最多{V1:diff()}张其他手牌。\n[gold]消耗。[/gold]",
+        "eng": "Draw {V0:diff()} cards.\n[gold]Decompose[/gold] up to {V1:diff()} other cards in your hand.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "AutomailRush",
+      "name": {
+        "zhs": "机械铠连打",
+        "eng": "Automail Rush"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Attack",
+      "rarity": "Uncommon",
+      "archetype": "automail",
+      "target": "Enemy",
+      "effects": [
+        {
+          "op": "damage",
+          "amount": [
+            3,
+            4
+          ],
+          "hits": 3
+        }
+      ],
+      "transmute": {
+        "cost": [
+          2,
+          2
+        ],
+        "effects": [
+          {
+            "op": "damage",
+            "amount": [
+              3,
+              4
+            ],
+            "hits": 2
+          }
+        ]
+      },
+      "description": {
+        "zhs": "造成{V0:diff()}点伤害，共3次。\n[gold]炼成 {Forge:diff()}[/gold]：造成{T0:diff()}点伤害，共2次。",
+        "eng": "Deal {V0:diff()} damage 3 times.\n[gold]Transmute {Forge:diff()}[/gold]: Deal {T0:diff()} damage 2 times."
+      }
+    },
+    {
+      "id": "BladeExtension",
+      "name": {
+        "zhs": "延伸刃",
+        "eng": "Blade Extension"
+      },
+      "cost": [
+        2,
+        2
+      ],
+      "type": "Attack",
+      "rarity": "Uncommon",
+      "archetype": "automail",
+      "target": "Enemy",
+      "effects": [
+        {
+          "op": "damage",
+          "amount": [
+            15,
+            20
+          ]
+        }
+      ],
+      "transmute": {
+        "cost": [
+          3,
+          3
+        ],
+        "effects": [
+          {
+            "op": "vulnerable",
+            "amount": [
+              2,
+              2
+            ]
+          }
+        ]
+      },
+      "description": {
+        "zhs": "造成{V0:diff()}点伤害。\n[gold]炼成 {Forge:diff()}[/gold]：给予{T0:diff()}层易伤。",
+        "eng": "Deal {V0:diff()} damage.\n[gold]Transmute {Forge:diff()}[/gold]: Apply {T0:diff()} Vulnerable."
+      }
+    },
+    {
+      "id": "CrossCounter",
+      "name": {
+        "zhs": "交叉反击",
+        "eng": "Cross Counter"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Uncommon",
+      "archetype": "bulwark",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "block",
+          "amount": [
+            8,
+            11
+          ]
+        },
+        {
+          "op": "power",
+          "amount": [
+            4,
+            6
+          ],
+          "id": "CounterGuard"
+        }
+      ],
+      "description": {
+        "zhs": "获得{V0:diff()}点格挡。\n本回合每次受到攻击伤害，对攻击者造成{V1:diff()}点伤害。下个回合开始时失去此效果。",
+        "eng": "Gain {V0:diff()} Block.\nWhen you take attack damage, deal {V1:diff()} damage to the attacker. Removed at the start of your next turn."
+      }
+    },
+    {
+      "id": "MagneticVolley",
+      "name": {
+        "zhs": "金属弹幕",
+        "eng": "Magnetic Volley"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Attack",
+      "rarity": "Uncommon",
+      "archetype": "automail",
+      "target": "AllEnemies",
+      "effects": [
+        {
+          "op": "damageAll",
+          "amount": [
+            3,
+            4
+          ],
+          "hits": 2
+        }
+      ],
+      "transmute": {
+        "cost": [
+          2,
+          2
+        ],
+        "effects": [
+          {
+            "op": "vigor",
+            "amount": [
+              4,
+              6
+            ]
+          }
+        ]
+      },
+      "description": {
+        "zhs": "对所有敌人造成{V0:diff()}点伤害，共2次。\n[gold]炼成 {Forge:diff()}[/gold]：获得{T0:diff()}点活力。",
+        "eng": "Deal {V0:diff()} damage to ALL enemies 2 times.\n[gold]Transmute {Forge:diff()}[/gold]: Gain {T0:diff()} Vigor."
+      }
+    },
+    {
+      "id": "RedCoatFeint",
+      "name": {
+        "zhs": "红衣佯攻",
+        "eng": "Red Coat Feint"
+      },
+      "cost": [
+        0,
+        0
+      ],
+      "type": "Skill",
+      "rarity": "Uncommon",
+      "archetype": "automail",
+      "target": "Enemy",
+      "effects": [
+        {
+          "op": "weak",
+          "amount": [
+            1,
+            2
+          ]
+        },
+        {
+          "op": "vulnerable",
+          "amount": [
+            1,
+            2
+          ]
+        }
+      ],
+      "exhaust": true,
+      "description": {
+        "zhs": "给予{V0:diff()}层虚弱。\n给予{V1:diff()}层易伤。\n[gold]消耗。[/gold]",
+        "eng": "Apply {V0:diff()} Weak.\nApply {V1:diff()} Vulnerable.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "PressurePoint",
+      "name": {
+        "zhs": "结构弱点",
+        "eng": "Pressure Point"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Attack",
+      "rarity": "Uncommon",
+      "archetype": "automail",
+      "target": "Enemy",
+      "effects": [
+        {
+          "op": "damage",
+          "amount": [
+            9,
+            12
+          ]
+        },
+        {
+          "op": "damage",
+          "amount": [
+            6,
+            9
+          ],
+          "condition": "transmutedThisTurn"
+        }
+      ],
+      "description": {
+        "zhs": "造成{V0:diff()}点伤害。\n若本回合已完成炼成，造成{V1:diff()}点伤害。",
+        "eng": "Deal {V0:diff()} damage.\nIf you Transmuted this turn, Deal {V1:diff()} damage."
+      }
+    },
+    {
+      "id": "SteelSequence",
+      "name": {
+        "zhs": "钢铁连携",
+        "eng": "Steel Sequence"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Attack",
+      "rarity": "Uncommon",
+      "archetype": "automail",
+      "target": "Enemy",
+      "effects": [
+        {
+          "op": "damage",
+          "amount": [
+            5,
+            7
+          ]
+        },
+        {
+          "op": "draw",
+          "amount": [
+            1,
+            1
+          ]
+        }
+      ],
+      "transmute": {
+        "cost": [
+          1,
+          1
+        ],
+        "effects": [
+          {
+            "op": "create",
+            "amount": [
+              1,
+              1
+            ],
+            "id": "AlchemyBlade"
+          }
+        ]
+      },
+      "description": {
+        "zhs": "造成{V0:diff()}点伤害。\n抽{V1:diff()}张牌。\n[gold]炼成 {Forge:diff()}[/gold]：将{T0:diff()}张[gold]炼成短刃[/gold]加入手牌。",
+        "eng": "Deal {V0:diff()} damage.\nDraw {V1:diff()} cards.\n[gold]Transmute {Forge:diff()}[/gold]: Add {T0:diff()} [gold]Alchemy Blade[/gold] to your hand."
+      }
+    },
+    {
+      "id": "ArmamentRack",
+      "name": {
+        "zhs": "临时武库",
+        "eng": "Armament Rack"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Uncommon",
+      "archetype": "automail",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "create",
+          "amount": [
+            2,
+            3
+          ],
+          "id": "AlchemyBlade"
+        }
+      ],
+      "exhaust": true,
+      "description": {
+        "zhs": "将{V0:diff()}张[gold]炼成短刃[/gold]加入手牌。\n[gold]消耗。[/gold]",
+        "eng": "Add {V0:diff()} [gold]Alchemy Blade[/gold] to your hand.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "Counterweight",
+      "name": {
+        "zhs": "配重调校",
+        "eng": "Counterweight"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Power",
+      "rarity": "Uncommon",
+      "archetype": "automail",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "power",
+          "amount": [
+            2,
+            3
+          ],
+          "id": "Counterweight"
+        }
+      ],
+      "description": {
+        "zhs": "每回合第一次炼成后，获得{V0:diff()}点力量，回合结束时失去。",
+        "eng": "After your first Transmutation each turn, gain {V0:diff()} Strength this turn."
+      }
+    },
+    {
+      "id": "TemperedAutomail",
+      "name": {
+        "zhs": "淬炼机械铠",
+        "eng": "Tempered Automail"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Power",
+      "rarity": "Uncommon",
+      "archetype": "automail",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "power",
+          "amount": [
+            2,
+            3
+          ],
+          "id": "TemperedAutomail"
+        }
+      ],
+      "description": {
+        "zhs": "每回合第一次打出衍生攻击牌时，获得{V0:diff()}材料。",
+        "eng": "The first time you play a generated Attack each turn, gain {V0:diff()} Material."
+      }
+    },
+    {
+      "id": "LivingBulwark",
+      "name": {
+        "zhs": "移动堡垒",
+        "eng": "Living Bulwark"
+      },
+      "cost": [
+        2,
+        2
+      ],
+      "type": "Skill",
+      "rarity": "Uncommon",
+      "archetype": "bulwark",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "block",
+          "amount": [
+            16,
+            20
+          ]
+        }
+      ],
+      "transmute": {
+        "cost": [
+          3,
+          3
+        ],
+        "effects": [
+          {
+            "op": "retainBlock",
+            "amount": [
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "exhaust": true,
+      "description": {
+        "zhs": "获得{V0:diff()}点格挡。\n[gold]炼成 {Forge:diff()}[/gold]：下回合开始时保留格挡。\n[gold]消耗。[/gold]",
+        "eng": "Gain {V0:diff()} Block.\n[gold]Transmute {Forge:diff()}[/gold]: Keep your Block at the start of your next turn.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "StonePillars",
+      "name": {
+        "zhs": "支撑石柱",
+        "eng": "Stone Pillars"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Uncommon",
+      "archetype": "bulwark",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "blockNextTurn",
+          "amount": [
+            10,
+            14
+          ]
+        }
+      ],
+      "transmute": {
+        "cost": [
+          2,
+          2
+        ],
+        "effects": [
+          {
+            "op": "block",
+            "amount": [
+              6,
+              8
+            ]
+          }
+        ]
+      },
+      "description": {
+        "zhs": "下回合开始时获得{V0:diff()}点格挡。\n[gold]炼成 {Forge:diff()}[/gold]：获得{T0:diff()}点格挡。",
+        "eng": "Gain {V0:diff()} Block at the start of your next turn.\n[gold]Transmute {Forge:diff()}[/gold]: Gain {T0:diff()} Block."
+      }
+    },
+    {
+      "id": "RubbleShield",
+      "name": {
+        "zhs": "碎石护盾",
+        "eng": "Rubble Shield"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Uncommon",
+      "archetype": "bulwark",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "block",
+          "amount": [
+            3,
+            6
+          ]
+        },
+        {
+          "op": "blockPerMaterial",
+          "amount": [
+            1,
+            1
+          ],
+          "cap": 8
+        }
+      ],
+      "description": {
+        "zhs": "获得{V0:diff()}点格挡。\n每拥有1材料，获得{V1:diff()}点格挡，最多计算8材料。",
+        "eng": "Gain {V0:diff()} Block.\nGain {V1:diff()} Block per Material, counting up to 8 Material."
+      }
+    },
+    {
+      "id": "ReinforcedFrame",
+      "name": {
+        "zhs": "加固骨架",
+        "eng": "Reinforced Frame"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Power",
+      "rarity": "Uncommon",
+      "archetype": "bulwark",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "power",
+          "amount": [
+            3,
+            4
+          ],
+          "id": "ReinforcedFrame"
+        }
+      ],
+      "description": {
+        "zhs": "每次成功炼成后，获得{V0:diff()}点格挡。",
+        "eng": "After each successful Transmutation, gain {V0:diff()} Block."
+      }
+    },
+    {
+      "id": "GuardedExchange",
+      "name": {
+        "zhs": "防守交换",
+        "eng": "Guarded Exchange"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Uncommon",
+      "archetype": "bulwark",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "block",
+          "amount": [
+            8,
+            11
+          ]
+        },
+        {
+          "op": "decompose",
+          "amount": [
+            1,
+            1
+          ]
+        }
+      ],
+      "transmute": {
+        "cost": [
+          1,
+          1
+        ],
+        "effects": [
+          {
+            "op": "draw",
+            "amount": [
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "description": {
+        "zhs": "获得{V0:diff()}点格挡。\n[gold]分解[/gold]最多{V1:diff()}张其他手牌。\n[gold]炼成 {Forge:diff()}[/gold]：抽{T0:diff()}张牌。",
+        "eng": "Gain {V0:diff()} Block.\n[gold]Decompose[/gold] up to {V1:diff()} other cards in your hand.\n[gold]Transmute {Forge:diff()}[/gold]: Draw {T0:diff()} cards."
+      }
+    },
+    {
+      "id": "SeismicReversal",
+      "name": {
+        "zhs": "震地逆转",
+        "eng": "Seismic Reversal"
+      },
+      "cost": [
+        2,
+        2
+      ],
+      "type": "Attack",
+      "rarity": "Uncommon",
+      "archetype": "bulwark",
+      "target": "AllEnemies",
+      "effects": [
+        {
+          "op": "damageAll",
+          "amount": [
+            8,
+            11
+          ]
+        },
+        {
+          "op": "block",
+          "amount": [
+            8,
+            11
+          ]
+        }
+      ],
+      "transmute": {
+        "cost": [
+          3,
+          3
+        ],
+        "effects": [
+          {
+            "op": "power",
+            "amount": [
+              3,
+              5
+            ],
+            "id": "CounterGuard"
+          }
+        ]
+      },
+      "description": {
+        "zhs": "对所有敌人造成{V0:diff()}点伤害。\n获得{V1:diff()}点格挡。\n[gold]炼成 {Forge:diff()}[/gold]：本回合每次受到攻击伤害，对攻击者造成{T0:diff()}点伤害。下个回合开始时失去此效果。",
+        "eng": "Deal {V0:diff()} damage to ALL enemies.\nGain {V1:diff()} Block.\n[gold]Transmute {Forge:diff()}[/gold]: When you take attack damage, deal {T0:diff()} damage to the attacker. Removed at the start of your next turn."
+      }
+    },
+    {
+      "id": "EmergencyRebuild",
+      "name": {
+        "zhs": "紧急重建",
+        "eng": "Emergency Rebuild"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Uncommon",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "block",
+          "amount": [
+            9,
+            12
+          ]
+        },
+        {
+          "op": "reclaim",
+          "amount": [
+            1,
+            1
+          ]
+        }
+      ],
+      "exhaust": true,
+      "description": {
+        "zhs": "获得{V0:diff()}点格挡。\n将消耗牌堆中最多{V1:diff()}张非衍生攻击牌或技能牌移回手牌。\n[gold]消耗。[/gold]",
+        "eng": "Gain {V0:diff()} Block.\nReturn up to {V1:diff()} non-Token Attacks or Skills from your Exhaust pile to your hand.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "FortressBlueprint",
+      "name": {
+        "zhs": "堡垒蓝图",
+        "eng": "Fortress Blueprint"
+      },
+      "cost": [
+        2,
+        2
+      ],
+      "type": "Power",
+      "rarity": "Uncommon",
+      "archetype": "bulwark",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "power",
+          "amount": [
+            9,
+            12
+          ],
+          "id": "FortressBlueprint"
+        }
+      ],
+      "description": {
+        "zhs": "回合结束时，若至少拥有4材料，获得{V0:diff()}点格挡。",
+        "eng": "At the end of your turn, if you have at least 4 Material, gain {V0:diff()} Block."
+      }
+    },
+    {
+      "id": "EfficientHands",
+      "name": {
+        "zhs": "熟练双手",
+        "eng": "Efficient Hands"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Power",
+      "rarity": "Uncommon",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "power",
+          "amount": [
+            1,
+            2
+          ],
+          "id": "EfficientHands"
+        }
+      ],
+      "description": {
+        "zhs": "每回合第一次成功分解时，额外获得{V0:diff()}材料。",
+        "eng": "After your first successful Decomposition each turn, gain {V0:diff()} extra Material."
+      }
+    },
+    {
+      "id": "ClosedLoop",
+      "name": {
+        "zhs": "闭合循环",
+        "eng": "Closed Loop"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Power",
+      "rarity": "Uncommon",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "power",
+          "amount": [
+            1,
+            2
+          ],
+          "id": "ClosedLoop"
+        }
+      ],
+      "description": {
+        "zhs": "每回合第一次成功分解后，抽{V0:diff()}张牌。",
+        "eng": "After your first successful Decomposition each turn, draw {V0:diff()} cards."
+      }
+    },
+    {
+      "id": "FineSeparation",
+      "name": {
+        "zhs": "精密分离",
+        "eng": "Fine Separation"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Uncommon",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "decompose",
+          "amount": [
+            2,
+            3
+          ]
+        },
+        {
+          "op": "material",
+          "amount": [
+            1,
+            1
+          ]
+        }
+      ],
+      "description": {
+        "zhs": "[gold]分解[/gold]最多{V0:diff()}张其他手牌。\n获得{V1:diff()}材料。",
+        "eng": "[gold]Decompose[/gold] up to {V0:diff()} other cards in your hand.\nGain {V1:diff()} Material."
+      }
+    },
+    {
+      "id": "Reclamation",
+      "name": {
+        "zhs": "废料回收",
+        "eng": "Reclamation"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Uncommon",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "reclaim",
+          "amount": [
+            1,
+            2
+          ]
+        }
+      ],
+      "exhaust": true,
+      "description": {
+        "zhs": "将消耗牌堆中最多{V0:diff()}张非衍生攻击牌或技能牌移回手牌。\n[gold]消耗。[/gold]",
+        "eng": "Return up to {V0:diff()} non-Token Attacks or Skills from your Exhaust pile to your hand.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "EquivalentFuel",
+      "name": {
+        "zhs": "等价燃料",
+        "eng": "Equivalent Fuel"
+      },
+      "cost": [
+        0,
+        0
+      ],
+      "type": "Skill",
+      "rarity": "Uncommon",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [],
+      "transmute": {
+        "cost": [
+          2,
+          2
+        ],
+        "effects": [
+          {
+            "op": "energy",
+            "amount": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "exhaust": true,
+      "description": {
+        "zhs": "[gold]炼成 {Forge:diff()}[/gold]：获得{T0:diff()}点能量。\n[gold]消耗。[/gold]",
+        "eng": "[gold]Transmute {Forge:diff()}[/gold]: Gain {T0:diff()} Energy.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "QuickStudy",
+      "name": {
+        "zhs": "瞬时解析",
+        "eng": "Quick Study"
+      },
+      "cost": [
+        0,
+        0
+      ],
+      "type": "Skill",
+      "rarity": "Uncommon",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "draw",
+          "amount": [
+            3,
+            4
+          ]
+        },
+        {
+          "op": "decompose",
+          "amount": [
+            2,
+            2
+          ]
+        }
+      ],
+      "exhaust": true,
+      "description": {
+        "zhs": "抽{V0:diff()}张牌。\n[gold]分解[/gold]最多{V1:diff()}张其他手牌。\n[gold]消耗。[/gold]",
+        "eng": "Draw {V0:diff()} cards.\n[gold]Decompose[/gold] up to {V1:diff()} other cards in your hand.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "BlueprintCache",
+      "name": {
+        "zhs": "备用方案",
+        "eng": "Blueprint Cache"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Uncommon",
+      "archetype": "shared",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "chooseArmament",
+          "amount": [
+            1,
+            2
+          ]
+        }
+      ],
+      "description": {
+        "zhs": "从石枪、锁链和扳手中选择{V0:diff()}次，将所选牌加入手牌。",
+        "eng": "Choose {V0:diff()} times from Stone Lance, Binding Chain and Spanner. Add your choices to your hand."
+      }
+    },
+    {
+      "id": "Reforge",
+      "name": {
+        "zhs": "拆解再铸",
+        "eng": "Reforge"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Uncommon",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "decompose",
+          "amount": [
+            1,
+            1
+          ]
+        },
+        {
+          "op": "create",
+          "amount": [
+            1,
+            1
+          ],
+          "id": "AlchemyBlade"
+        },
+        {
+          "op": "create",
+          "amount": [
+            1,
+            1
+          ],
+          "id": "AlchemyBuckler"
+        }
+      ],
+      "transmute": {
+        "cost": [
+          2,
+          2
+        ],
+        "effects": [
+          {
+            "op": "draw",
+            "amount": [
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "description": {
+        "zhs": "[gold]分解[/gold]最多{V0:diff()}张其他手牌。\n将{V1:diff()}张[gold]炼成短刃[/gold]加入手牌。\n将{V2:diff()}张[gold]炼成圆盾[/gold]加入手牌。\n[gold]炼成 {Forge:diff()}[/gold]：抽{T0:diff()}张牌。",
+        "eng": "[gold]Decompose[/gold] up to {V0:diff()} other cards in your hand.\nAdd {V1:diff()} [gold]Alchemy Blade[/gold] to your hand.\nAdd {V2:diff()} [gold]Alchemy Buckler[/gold] to your hand.\n[gold]Transmute {Forge:diff()}[/gold]: Draw {T0:diff()} cards."
+      }
+    },
+    {
+      "id": "MolecularInsight",
+      "name": {
+        "zhs": "分子洞察",
+        "eng": "Molecular Insight"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Uncommon",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "draw",
+          "amount": [
+            2,
+            3
+          ]
+        }
+      ],
+      "transmute": {
+        "cost": [
+          2,
+          2
+        ],
+        "effects": [
+          {
+            "op": "energy",
+            "amount": [
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "exhaust": true,
+      "description": {
+        "zhs": "抽{V0:diff()}张牌。\n[gold]炼成 {Forge:diff()}[/gold]：获得{T0:diff()}点能量。\n[gold]消耗。[/gold]",
+        "eng": "Draw {V0:diff()} cards.\n[gold]Transmute {Forge:diff()}[/gold]: Gain {T0:diff()} Energy.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "FieldWorkshop",
+      "name": {
+        "zhs": "战地工坊",
+        "eng": "Field Workshop"
+      },
+      "cost": [
+        2,
+        1
+      ],
+      "type": "Power",
+      "rarity": "Uncommon",
+      "archetype": "shared",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "power",
+          "amount": [
+            1,
+            1
+          ],
+          "id": "FieldWorkshop"
+        }
+      ],
+      "description": {
+        "zhs": "每回合第一次成功炼成后，将{V0:diff()}张维修扳手加入手牌。",
+        "eng": "After your first successful Transmutation each turn, add {V0:diff()} Spanners to your hand."
+      }
+    },
+    {
+      "id": "NoCircleNeeded",
+      "name": {
+        "zhs": "无阵炼成",
+        "eng": "No Circle Needed"
+      },
+      "cost": [
+        2,
+        2
+      ],
+      "type": "Power",
+      "rarity": "Rare",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "power",
+          "amount": [
+            1,
+            2
+          ],
+          "id": "NoCircleNeeded"
+        }
+      ],
+      "description": {
+        "zhs": "每回合前2次成功炼成后，返还{V0:diff()}材料，最多返还该次炼成的实际消耗。",
+        "eng": "After your first 2 Transmutations each turn, refund {V0:diff()} Material, up to the amount spent."
+      }
+    },
+    {
+      "id": "ForbiddenExchange",
+      "name": {
+        "zhs": "禁忌交换",
+        "eng": "Forbidden Exchange"
+      },
+      "cost": [
+        0,
+        0
+      ],
+      "type": "Skill",
+      "rarity": "Rare",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "loseHp",
+          "amount": [
+            6,
+            4
+          ]
+        },
+        {
+          "op": "material",
+          "amount": [
+            6,
+            6
+          ]
+        },
+        {
+          "op": "energy",
+          "amount": [
+            1,
+            1
+          ]
+        }
+      ],
+      "exhaust": true,
+      "description": {
+        "zhs": "失去{V0:diff()}点生命。\n获得{V1:diff()}材料。\n获得{V2:diff()}点能量。\n[gold]消耗。[/gold]",
+        "eng": "Lose {V0:diff()} HP.\nGain {V1:diff()} Material.\nGain {V2:diff()} Energy.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "PhilosophersRefusal",
+      "name": {
+        "zhs": "拒绝贤者之石",
+        "eng": "Refuse the Stone"
+      },
+      "cost": [
+        2,
+        2
+      ],
+      "type": "Power",
+      "rarity": "Rare",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "power",
+          "amount": [
+            4,
+            6
+          ],
+          "id": "PhilosophersRefusal"
+        }
+      ],
+      "description": {
+        "zhs": "每通过炼成累计消耗8材料，抽1张牌并获得{V0:diff()}点格挡。",
+        "eng": "For every 8 Material spent on Transmutation, draw 1 card and gain {V0:diff()} Block."
+      }
+    },
+    {
+      "id": "FullmetalAlchemist",
+      "name": {
+        "zhs": "钢之炼金术师",
+        "eng": "Fullmetal Alchemist"
+      },
+      "cost": [
+        3,
+        3
+      ],
+      "type": "Attack",
+      "rarity": "Rare",
+      "archetype": "automail",
+      "target": "Enemy",
+      "effects": [
+        {
+          "op": "damage",
+          "amount": [
+            24,
+            32
+          ]
+        }
+      ],
+      "transmute": {
+        "cost": [
+          6,
+          6
+        ],
+        "effects": [
+          {
+            "op": "damage",
+            "amount": [
+              24,
+              32
+            ]
+          }
+        ]
+      },
+      "exhaust": true,
+      "description": {
+        "zhs": "造成{V0:diff()}点伤害。\n[gold]炼成 {Forge:diff()}[/gold]：造成{T0:diff()}点伤害。\n[gold]消耗。[/gold]",
+        "eng": "Deal {V0:diff()} damage.\n[gold]Transmute {Forge:diff()}[/gold]: Deal {T0:diff()} damage.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "ClapOfCreation",
+      "name": {
+        "zhs": "合掌创造",
+        "eng": "Clap of Creation"
+      },
+      "cost": [
+        2,
+        2
+      ],
+      "type": "Skill",
+      "rarity": "Rare",
+      "archetype": "shared",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "create",
+          "amount": [
+            2,
+            2
+          ],
+          "id": "AlchemyBlade"
+        },
+        {
+          "op": "create",
+          "amount": [
+            2,
+            2
+          ],
+          "id": "AlchemyBuckler"
+        },
+        {
+          "op": "material",
+          "amount": [
+            2,
+            3
+          ]
+        }
+      ],
+      "exhaust": true,
+      "description": {
+        "zhs": "将{V0:diff()}张[gold]炼成短刃[/gold]加入手牌。\n将{V1:diff()}张[gold]炼成圆盾[/gold]加入手牌。\n获得{V2:diff()}材料。\n[gold]消耗。[/gold]",
+        "eng": "Add {V0:diff()} [gold]Alchemy Blade[/gold] to your hand.\nAdd {V1:diff()} [gold]Alchemy Buckler[/gold] to your hand.\nGain {V2:diff()} Material.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "UnbrokenPromise",
+      "name": {
+        "zhs": "不灭的约定",
+        "eng": "Unbroken Promise"
+      },
+      "cost": [
+        2,
+        2
+      ],
+      "type": "Skill",
+      "rarity": "Rare",
+      "archetype": "bulwark",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "block",
+          "amount": [
+            20,
+            26
+          ]
+        },
+        {
+          "op": "heal",
+          "amount": [
+            3,
+            5
+          ]
+        }
+      ],
+      "exhaust": true,
+      "description": {
+        "zhs": "获得{V0:diff()}点格挡。\n回复{V1:diff()}点生命。\n[gold]消耗。[/gold]",
+        "eng": "Gain {V0:diff()} Block.\nHeal {V1:diff()} HP.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "BrothersResolve",
+      "name": {
+        "zhs": "兄弟的决意",
+        "eng": "Brothers Resolve"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Rare",
+      "archetype": "shared",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "draw",
+          "amount": [
+            3,
+            4
+          ]
+        },
+        {
+          "op": "block",
+          "amount": [
+            8,
+            12
+          ]
+        }
+      ],
+      "exhaust": true,
+      "description": {
+        "zhs": "抽{V0:diff()}张牌。\n获得{V1:diff()}点格挡。\n[gold]消耗。[/gold]",
+        "eng": "Draw {V0:diff()} cards.\nGain {V1:diff()} Block.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "MasterworkArm",
+      "name": {
+        "zhs": "机械铠杰作",
+        "eng": "Masterwork Arm"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Power",
+      "rarity": "Rare",
+      "archetype": "automail",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "power",
+          "amount": [
+            2,
+            3
+          ],
+          "id": "MasterworkArm"
+        }
+      ],
+      "description": {
+        "zhs": "每次成功炼成后，获得{V0:diff()}点活力。",
+        "eng": "After each successful Transmutation, gain {V0:diff()} Vigor."
+      }
+    },
+    {
+      "id": "CityOfStone",
+      "name": {
+        "zhs": "石之城",
+        "eng": "City of Stone"
+      },
+      "cost": [
+        3,
+        3
+      ],
+      "type": "Skill",
+      "rarity": "Rare",
+      "archetype": "bulwark",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "block",
+          "amount": [
+            30,
+            40
+          ]
+        },
+        {
+          "op": "retainBlock",
+          "amount": [
+            1,
+            1
+          ]
+        }
+      ],
+      "exhaust": true,
+      "description": {
+        "zhs": "获得{V0:diff()}点格挡。\n下回合开始时保留格挡。\n[gold]消耗。[/gold]",
+        "eng": "Gain {V0:diff()} Block.\nKeep your Block at the start of your next turn.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "Earthshaker",
+      "name": {
+        "zhs": "大地重构",
+        "eng": "Earthshaker"
+      },
+      "cost": [
+        3,
+        3
+      ],
+      "type": "Attack",
+      "rarity": "Rare",
+      "archetype": "bulwark",
+      "target": "AllEnemies",
+      "effects": [
+        {
+          "op": "damageAll",
+          "amount": [
+            20,
+            27
+          ]
+        }
+      ],
+      "transmute": {
+        "cost": [
+          4,
+          4
+        ],
+        "effects": [
+          {
+            "op": "damageAll",
+            "amount": [
+              12,
+              16
+            ]
+          }
+        ]
+      },
+      "description": {
+        "zhs": "对所有敌人造成{V0:diff()}点伤害。\n[gold]炼成 {Forge:diff()}[/gold]：对所有敌人造成{T0:diff()}点伤害。",
+        "eng": "Deal {V0:diff()} damage to ALL enemies.\n[gold]Transmute {Forge:diff()}[/gold]: Deal {T0:diff()} damage to ALL enemies."
+      }
+    },
+    {
+      "id": "PerfectReconstruction",
+      "name": {
+        "zhs": "完美再构筑",
+        "eng": "Perfect Reconstruction"
+      },
+      "cost": [
+        2,
+        2
+      ],
+      "type": "Skill",
+      "rarity": "Rare",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "reclaim",
+          "amount": [
+            2,
+            3
+          ]
+        }
+      ],
+      "exhaust": true,
+      "description": {
+        "zhs": "将消耗牌堆中最多{V0:diff()}张非衍生攻击牌或技能牌移回手牌。\n[gold]消耗。[/gold]",
+        "eng": "Return up to {V0:diff()} non-Token Attacks or Skills from your Exhaust pile to your hand.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "LawOfConservation",
+      "name": {
+        "zhs": "守恒定律",
+        "eng": "Law of Conservation"
+      },
+      "cost": [
+        2,
+        2
+      ],
+      "type": "Power",
+      "rarity": "Rare",
+      "archetype": "shared",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "power",
+          "amount": [
+            2,
+            3
+          ],
+          "id": "LawOfConservation"
+        }
+      ],
+      "description": {
+        "zhs": "回合结束时，若没有材料，获得{V0:diff()}材料。",
+        "eng": "At the end of your turn, if you have no Material, gain {V0:diff()} Material."
+      }
+    },
+    {
+      "id": "AlchemyWithoutSacrifice",
+      "name": {
+        "zhs": "无需牺牲的炼金术",
+        "eng": "Alchemy Without Sacrifice"
+      },
+      "cost": [
+        3,
+        2
+      ],
+      "type": "Power",
+      "rarity": "Rare",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "power",
+          "amount": [
+            2,
+            2
+          ],
+          "id": "AlchemyWithoutSacrifice"
+        }
+      ],
+      "description": {
+        "zhs": "每回合开始时，获得{V0:diff()}材料。",
+        "eng": "At the start of each turn, gain {V0:diff()} Material."
+      }
+    },
+    {
+      "id": "LastTransmutation",
+      "name": {
+        "zhs": "最终炼成",
+        "eng": "Last Transmutation"
+      },
+      "cost": [
+        0,
+        0
+      ],
+      "type": "Attack",
+      "rarity": "Rare",
+      "archetype": "automail",
+      "target": "Enemy",
+      "effects": [
+        {
+          "op": "spendAllDamage",
+          "amount": [
+            4,
+            5
+          ]
+        }
+      ],
+      "exhaust": true,
+      "description": {
+        "zhs": "消耗所有材料，每消耗1材料造成{V0:diff()}点伤害。\n[gold]消耗。[/gold]",
+        "eng": "Spend ALL Material. Deal {V0:diff()} damage per Material spent.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "HumanHands",
+      "name": {
+        "zhs": "人的双手",
+        "eng": "Human Hands"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Power",
+      "rarity": "Rare",
+      "archetype": "shared",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "power",
+          "amount": [
+            2,
+            3
+          ],
+          "id": "HumanHands"
+        }
+      ],
+      "description": {
+        "zhs": "每回合首次同时满足已打出攻击牌和技能牌时，获得{V0:diff()}材料。",
+        "eng": "Once each turn, after you have played both an Attack and a Skill, gain {V0:diff()} Material."
+      }
+    },
+    {
+      "id": "NorthernFortress",
+      "name": {
+        "zhs": "北方要塞",
+        "eng": "Northern Fortress"
+      },
+      "cost": [
+        2,
+        2
+      ],
+      "type": "Power",
+      "rarity": "Rare",
+      "archetype": "bulwark",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "power",
+          "amount": [
+            6,
+            9
+          ],
+          "id": "NorthernFortress"
+        }
+      ],
+      "description": {
+        "zhs": "若你上回合完成过炼成，回合开始时获得{V0:diff()}点格挡。",
+        "eng": "At the start of your turn, if you Transmuted last turn, gain {V0:diff()} Block."
+      }
+    },
+    {
+      "id": "AlchemyBlade",
+      "name": {
+        "zhs": "炼成短刃",
+        "eng": "Alchemy Blade"
+      },
+      "cost": [
+        0,
+        0
+      ],
+      "type": "Attack",
+      "rarity": "Token",
+      "archetype": "automail",
+      "target": "Enemy",
+      "effects": [
+        {
+          "op": "damage",
+          "amount": [
+            5,
+            7
+          ]
+        }
+      ],
+      "exhaust": true,
+      "ethereal": true,
+      "description": {
+        "zhs": "造成{V0:diff()}点伤害。\n[gold]虚无。[/gold]\n[gold]消耗。[/gold]",
+        "eng": "Deal {V0:diff()} damage.\n[gold]Ethereal.[/gold]\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "AlchemyBuckler",
+      "name": {
+        "zhs": "炼成圆盾",
+        "eng": "Alchemy Buckler"
+      },
+      "cost": [
+        0,
+        0
+      ],
+      "type": "Skill",
+      "rarity": "Token",
+      "archetype": "bulwark",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "block",
+          "amount": [
+            5,
+            7
+          ]
+        }
+      ],
+      "exhaust": true,
+      "ethereal": true,
+      "description": {
+        "zhs": "获得{V0:diff()}点格挡。\n[gold]虚无。[/gold]\n[gold]消耗。[/gold]",
+        "eng": "Gain {V0:diff()} Block.\n[gold]Ethereal.[/gold]\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "Spanner",
+      "name": {
+        "zhs": "维修扳手",
+        "eng": "Spanner"
+      },
+      "cost": [
+        0,
+        0
+      ],
+      "type": "Skill",
+      "rarity": "Token",
+      "archetype": "shared",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "vigor",
+          "amount": [
+            3,
+            4
+          ]
+        },
+        {
+          "op": "block",
+          "amount": [
+            3,
+            4
+          ]
+        }
+      ],
+      "exhaust": true,
+      "ethereal": true,
+      "description": {
+        "zhs": "获得{V0:diff()}点活力。\n获得{V1:diff()}点格挡。\n[gold]虚无。[/gold]\n[gold]消耗。[/gold]",
+        "eng": "Gain {V0:diff()} Vigor.\nGain {V1:diff()} Block.\n[gold]Ethereal.[/gold]\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "StoneLance",
+      "name": {
+        "zhs": "炼成石枪",
+        "eng": "Stone Lance"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Attack",
+      "rarity": "Token",
+      "archetype": "automail",
+      "target": "Enemy",
+      "effects": [
+        {
+          "op": "damage",
+          "amount": [
+            12,
+            16
+          ]
+        },
+        {
+          "op": "vulnerable",
+          "amount": [
+            1,
+            1
+          ]
+        }
+      ],
+      "exhaust": true,
+      "ethereal": true,
+      "description": {
+        "zhs": "造成{V0:diff()}点伤害。\n给予{V1:diff()}层易伤。\n[gold]虚无。[/gold]\n[gold]消耗。[/gold]",
+        "eng": "Deal {V0:diff()} damage.\nApply {V1:diff()} Vulnerable.\n[gold]Ethereal.[/gold]\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "BindingChain",
+      "name": {
+        "zhs": "束缚锁链",
+        "eng": "Binding Chain"
+      },
+      "cost": [
+        0,
+        0
+      ],
+      "type": "Skill",
+      "rarity": "Token",
+      "archetype": "bulwark",
+      "target": "Enemy",
+      "effects": [
+        {
+          "op": "weak",
+          "amount": [
+            1,
+            2
+          ]
+        },
+        {
+          "op": "vulnerable",
+          "amount": [
+            1,
+            2
+          ]
+        }
+      ],
+      "exhaust": true,
+      "ethereal": true,
+      "description": {
+        "zhs": "给予{V0:diff()}层虚弱。\n给予{V1:diff()}层易伤。\n[gold]虚无。[/gold]\n[gold]消耗。[/gold]",
+        "eng": "Apply {V0:diff()} Weak.\nApply {V1:diff()} Vulnerable.\n[gold]Ethereal.[/gold]\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "ReconstructionDust",
+      "name": {
+        "zhs": "重构粉尘",
+        "eng": "Reconstruction Dust"
+      },
+      "cost": [
+        0,
+        0
+      ],
+      "type": "Skill",
+      "rarity": "Token",
+      "archetype": "cycle",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "material",
+          "amount": [
+            1,
+            2
+          ]
+        }
+      ],
+      "exhaust": true,
+      "ethereal": true,
+      "description": {
+        "zhs": "获得{V0:diff()}材料。\n[gold]虚无。[/gold]\n[gold]消耗。[/gold]",
+        "eng": "Gain {V0:diff()} Material.\n[gold]Ethereal.[/gold]\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "AncientEquation",
+      "name": {
+        "zhs": "先古方程",
+        "eng": "Ancient Equation"
+      },
+      "cost": [
+        2,
+        1
+      ],
+      "type": "Power",
+      "rarity": "Ancient",
+      "archetype": "shared",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "power",
+          "amount": [
+            1,
+            1
+          ],
+          "id": "AncientEquation"
+        }
+      ],
+      "description": {
+        "zhs": "每回合第一次炼成后，获得{V0:diff()}点能量。",
+        "eng": "After your first Transmutation each turn, gain {V0:diff()} Energy."
+      }
+    },
+    {
+      "id": "PeoplesAlchemist",
+      "name": {
+        "zhs": "人民的炼金术师",
+        "eng": "The Peoples Alchemist"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Ancient",
+      "archetype": "shared",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "material",
+          "amount": [
+            3,
+            4
+          ]
+        },
+        {
+          "op": "blockAllies",
+          "amount": [
+            8,
+            12
+          ]
+        }
+      ],
+      "exhaust": true,
+      "description": {
+        "zhs": "获得{V0:diff()}材料。\n所有玩家获得{V1:diff()}点格挡。\n[gold]消耗。[/gold]",
+        "eng": "Gain {V0:diff()} Material.\nALL players gain {V1:diff()} Block.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "SharedBlueprint",
+      "name": {
+        "zhs": "共享蓝图",
+        "eng": "Shared Blueprint"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Multiplayer",
+      "archetype": "shared",
+      "target": "Ally",
+      "effects": [
+        {
+          "op": "blockAlly",
+          "amount": [
+            10,
+            14
+          ]
+        },
+        {
+          "op": "material",
+          "amount": [
+            1,
+            1
+          ]
+        }
+      ],
+      "description": {
+        "zhs": "给予一名队友{V0:diff()}点格挡。\n获得{V1:diff()}材料。",
+        "eng": "Give an ally {V0:diff()} Block.\nGain {V1:diff()} Material."
+      }
+    },
+    {
+      "id": "FieldRepair",
+      "name": {
+        "zhs": "协同修缮",
+        "eng": "Field Repair"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Multiplayer",
+      "archetype": "bulwark",
+      "target": "Self",
+      "effects": [
+        {
+          "op": "blockAllies",
+          "amount": [
+            6,
+            9
+          ]
+        }
+      ],
+      "description": {
+        "zhs": "所有玩家获得{V0:diff()}点格挡。",
+        "eng": "ALL players gain {V0:diff()} Block."
+      }
+    },
+    {
+      "id": "ExchangeSignal",
+      "name": {
+        "zhs": "交换信号",
+        "eng": "Exchange Signal"
+      },
+      "cost": [
+        0,
+        0
+      ],
+      "type": "Skill",
+      "rarity": "Multiplayer",
+      "archetype": "cycle",
+      "target": "Ally",
+      "effects": [
+        {
+          "op": "drawAlly",
+          "amount": [
+            1,
+            2
+          ]
+        }
+      ],
+      "exhaust": true,
+      "description": {
+        "zhs": "一名队友抽{V0:diff()}张牌。\n[gold]消耗。[/gold]",
+        "eng": "An ally draws {V0:diff()} cards.\n[gold]Exhaust.[/gold]"
+      }
+    },
+    {
+      "id": "BrothersInArms",
+      "name": {
+        "zhs": "并肩而战",
+        "eng": "Brothers in Arms"
+      },
+      "cost": [
+        1,
+        1
+      ],
+      "type": "Skill",
+      "rarity": "Multiplayer",
+      "archetype": "automail",
+      "target": "Ally",
+      "effects": [
+        {
+          "op": "vigorAlly",
+          "amount": [
+            5,
+            8
+          ]
+        },
+        {
+          "op": "block",
+          "amount": [
+            5,
+            8
+          ]
+        }
+      ],
+      "description": {
+        "zhs": "给予一名队友{V0:diff()}点活力。\n获得{V1:diff()}点格挡。",
+        "eng": "Give an ally {V0:diff()} Vigor.\nGain {V1:diff()} Block."
+      }
+    }
+  ],
+  "powers": [
+    {
+      "id": "Material",
+      "zh": "材料",
+      "en": "Material",
+      "kind": "resource",
+      "zhText": "炼成所需的资源。上限12，跨回合保留，战斗结束时清空。",
+      "enText": "Resource for Transmutation. Maximum 12. Persists between turns and resets after combat."
+    },
+    {
+      "id": "CounterGuard",
+      "zh": "反击架势",
+      "en": "Counter Guard",
+      "kind": "temporary",
+      "zhText": "本回合每次受到攻击伤害，对攻击者造成{Amount}点伤害。下个回合开始时失去此效果。",
+      "enText": "When you take attack damage, deal {Amount} damage to the attacker. Removed at the start of your next turn."
+    },
+    {
+      "id": "Counterweight",
+      "zh": "配重调校",
+      "en": "Counterweight",
+      "kind": "permanent",
+      "zhText": "每回合第一次炼成后，获得{Amount}点力量，回合结束时失去。",
+      "enText": "After your first Transmutation each turn, gain {Amount} Strength this turn."
+    },
+    {
+      "id": "TemperedAutomail",
+      "zh": "淬炼机械铠",
+      "en": "Tempered Automail",
+      "kind": "permanent",
+      "zhText": "每回合第一次打出衍生攻击牌时，获得{Amount}材料。",
+      "enText": "The first time you play a generated Attack each turn, gain {Amount} Material."
+    },
+    {
+      "id": "ReinforcedFrame",
+      "zh": "加固骨架",
+      "en": "Reinforced Frame",
+      "kind": "permanent",
+      "zhText": "每次成功炼成后，获得{Amount}点格挡。",
+      "enText": "After each successful Transmutation, gain {Amount} Block."
+    },
+    {
+      "id": "FortressBlueprint",
+      "zh": "堡垒蓝图",
+      "en": "Fortress Blueprint",
+      "kind": "permanent",
+      "zhText": "回合结束时，若至少拥有4材料，获得{Amount}点格挡。",
+      "enText": "At the end of your turn, if you have at least 4 Material, gain {Amount} Block."
+    },
+    {
+      "id": "EfficientHands",
+      "zh": "熟练双手",
+      "en": "Efficient Hands",
+      "kind": "permanent",
+      "zhText": "每回合第一次成功分解时，额外获得{Amount}材料。",
+      "enText": "After your first successful Decomposition each turn, gain {Amount} extra Material."
+    },
+    {
+      "id": "ClosedLoop",
+      "zh": "闭合循环",
+      "en": "Closed Loop",
+      "kind": "permanent",
+      "zhText": "每回合第一次成功分解后，抽{Amount}张牌。",
+      "enText": "After your first successful Decomposition each turn, draw {Amount} cards."
+    },
+    {
+      "id": "FieldWorkshop",
+      "zh": "战地工坊",
+      "en": "Field Workshop",
+      "kind": "permanent",
+      "zhText": "每回合第一次成功炼成后，将{Amount}张维修扳手加入手牌。",
+      "enText": "After your first successful Transmutation each turn, add {Amount} Spanners to your hand."
+    },
+    {
+      "id": "NoCircleNeeded",
+      "zh": "无阵炼成",
+      "en": "No Circle Needed",
+      "kind": "permanent",
+      "zhText": "每回合前2次成功炼成后，返还{Amount}材料，最多返还该次炼成的实际消耗。",
+      "enText": "After your first 2 Transmutations each turn, refund {Amount} Material, up to the amount spent."
+    },
+    {
+      "id": "PhilosophersRefusal",
+      "zh": "拒绝贤者之石",
+      "en": "Refuse the Stone",
+      "kind": "permanent",
+      "zhText": "每通过炼成累计消耗8材料，抽1张牌并获得{Amount}点格挡。",
+      "enText": "For every 8 Material spent on Transmutation, draw 1 card and gain {Amount} Block."
+    },
+    {
+      "id": "MasterworkArm",
+      "zh": "机械铠杰作",
+      "en": "Masterwork Arm",
+      "kind": "permanent",
+      "zhText": "每次成功炼成后，获得{Amount}点活力。",
+      "enText": "After each successful Transmutation, gain {Amount} Vigor."
+    },
+    {
+      "id": "LawOfConservation",
+      "zh": "守恒定律",
+      "en": "Law of Conservation",
+      "kind": "permanent",
+      "zhText": "回合结束时，若没有材料，获得{Amount}材料。",
+      "enText": "At the end of your turn, if you have no Material, gain {Amount} Material."
+    },
+    {
+      "id": "AlchemyWithoutSacrifice",
+      "zh": "无需牺牲的炼金术",
+      "en": "Alchemy Without Sacrifice",
+      "kind": "permanent",
+      "zhText": "每回合开始时，获得{Amount}材料。",
+      "enText": "At the start of each turn, gain {Amount} Material."
+    },
+    {
+      "id": "HumanHands",
+      "zh": "人的双手",
+      "en": "Human Hands",
+      "kind": "permanent",
+      "zhText": "每回合首次同时满足已打出攻击牌和技能牌时，获得{Amount}材料。",
+      "enText": "Once each turn, after you have played both an Attack and a Skill, gain {Amount} Material."
+    },
+    {
+      "id": "NorthernFortress",
+      "zh": "北方要塞",
+      "en": "Northern Fortress",
+      "kind": "permanent",
+      "zhText": "若你上回合完成过炼成，回合开始时获得{Amount}点格挡。",
+      "enText": "At the start of your turn, if you Transmuted last turn, gain {Amount} Block."
+    },
+    {
+      "id": "AncientEquation",
+      "zh": "先古方程",
+      "en": "Ancient Equation",
+      "kind": "permanent",
+      "zhText": "每回合第一次炼成后，获得{Amount}点能量。",
+      "enText": "After your first Transmutation each turn, gain {Amount} Energy."
+    }
+  ],
+  "relics": [
+    {
+      "id": "SilverPocketWatch",
+      "rarity": "Starter",
+      "zh": "银怀表",
+      "en": "Silver Pocket Watch",
+      "zhText": "战斗开始时获得2材料。每回合第一次成功分解时，额外获得1材料。",
+      "enText": "At the start of combat, gain 2 Material. After your first successful Decomposition each turn, gain 1 extra Material.",
+      "flavor": "记住出发的理由。"
+    },
+    {
+      "id": "SpareBolt",
+      "rarity": "Common",
+      "zh": "备用螺栓",
+      "en": "Spare Bolt",
+      "zhText": "每打出5张攻击牌，获得2材料。计数在战斗结束时重置。",
+      "enText": "Every 5 Attacks you play, gain 2 Material. Resets after combat.",
+      "flavor": "再复杂的机械铠，也少不了这一颗。"
+    },
+    {
+      "id": "MaintenanceOil",
+      "rarity": "Common",
+      "zh": "机械铠保养油",
+      "en": "Maintenance Oil",
+      "zhText": "每回合第一次打出衍生牌时，获得3点格挡。",
+      "enText": "The first time you play a Token card each turn, gain 3 Block.",
+      "flavor": "把咔哒声留给敌人。"
+    },
+    {
+      "id": "TravelWrench",
+      "rarity": "Common",
+      "zh": "旅行扳手",
+      "en": "Travel Wrench",
+      "zhText": "每场战斗胜利后，回复2点生命。",
+      "enText": "After each combat victory, heal 2 HP.",
+      "flavor": "修好机械铠，然后继续走。"
+    },
+    {
+      "id": "AlchemistsChalk",
+      "rarity": "Common",
+      "zh": "炼金粉笔",
+      "en": "Alchemists Chalk",
+      "zhText": "每场战斗第一次成功分解后，抽2张牌。",
+      "enText": "After your first successful Decomposition each combat, draw 2 cards.",
+      "flavor": "掌握原理，比记住图形更重要。"
+    },
+    {
+      "id": "ArmorerGloves",
+      "rarity": "Uncommon",
+      "zh": "铠匠手套",
+      "en": "Armorer Gloves",
+      "zhText": "每次炼成实际消耗至少3材料后，获得4点活力。",
+      "enText": "After a Transmutation spends at least 3 Material, gain 4 Vigor.",
+      "flavor": "厚皮革上满是新旧交错的灼痕。"
+    },
+    {
+      "id": "BrothersSketch",
+      "rarity": "Uncommon",
+      "zh": "兄弟的草图",
+      "en": "Brothers Sketch",
+      "zhText": "若上回合既打出过攻击牌也打出过技能牌，本回合开始时将1张重构粉尘加入手牌。",
+      "enText": "At turn start, if you played both an Attack and a Skill last turn, add 1 Reconstruction Dust to your hand.",
+      "flavor": "两个人画出的答案。"
+    },
+    {
+      "id": "RedCoat",
+      "rarity": "Uncommon",
+      "zh": "红色长衣",
+      "en": "Red Coat",
+      "zhText": "每回合第一次成功炼成后，获得5点格挡。",
+      "enText": "After your first successful Transmutation each turn, gain 5 Block.",
+      "flavor": "鲜明的颜色，也是一种承诺。"
+    },
+    {
+      "id": "WorkshopLedger",
+      "rarity": "Uncommon",
+      "zh": "工坊账本",
+      "en": "Workshop Ledger",
+      "zhText": "每成功炼成3次，抽1张牌。计数在战斗结束时重置。",
+      "enText": "After every 3 successful Transmutations, draw 1 card. Resets after combat.",
+      "flavor": "材料去向，一笔也不能糊涂。"
+    },
+    {
+      "id": "WinryToolkit",
+      "rarity": "Rare",
+      "zh": "温莉的工具箱",
+      "en": "Winrys Toolkit",
+      "zhText": "每场战斗第一次成功炼成后，获得2点能量。",
+      "enText": "After your first successful Transmutation each combat, gain 2 Energy.",
+      "flavor": "有人把你的下一次出发，提前准备好了。"
+    },
+    {
+      "id": "UnfinishedPortrait",
+      "rarity": "Rare",
+      "zh": "未完成的合照",
+      "en": "Unfinished Portrait",
+      "zhText": "每场战斗限一次：回合开始时，若生命不高于最大生命的一半，回复5点生命并获得3材料。",
+      "enText": "Once per combat, at turn start, if your HP is at or below half of maximum, heal 5 HP and gain 3 Material.",
+      "flavor": "空着的位置，总有一天会补上。"
+    },
+    {
+      "id": "EquivalentScale",
+      "rarity": "Shop",
+      "zh": "等价天平",
+      "en": "Equivalent Scale",
+      "zhText": "回合开始时，若至少拥有6材料，消耗2材料并抽1张牌；否则获得1材料。此消耗不视为炼成。",
+      "enText": "At turn start, if you have at least 6 Material, spend 2 Material and draw 1 card. Otherwise, gain 1 Material. This is not a Transmutation.",
+      "flavor": "天平两端，都有值得保留的东西。"
+    }
+  ],
+  "potions": [
+    {
+      "id": "MaterialVial",
+      "rarity": "Common",
+      "zh": "材料试剂",
+      "en": "Material Vial",
+      "zhText": "获得5材料。",
+      "enText": "Gain 5 Material.",
+      "effects": [
+        {
+          "op": "material",
+          "amount": [
+            5,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QuicksetMortar",
+      "rarity": "Uncommon",
+      "zh": "速凝石浆",
+      "en": "Quickset Mortar",
+      "zhText": "获得12点格挡。下回合开始时获得8点格挡。",
+      "enText": "Gain 12 Block. Gain 8 Block at the start of your next turn.",
+      "effects": [
+        {
+          "op": "block",
+          "amount": [
+            12,
+            12
+          ]
+        },
+        {
+          "op": "blockNextTurn",
+          "amount": [
+            8,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PocketFoundry",
+      "rarity": "Rare",
+      "zh": "便携熔炉",
+      "en": "Pocket Foundry",
+      "zhText": "将2张炼成短刃和2张炼成圆盾加入手牌。",
+      "enText": "Add 2 Alchemy Blades and 2 Alchemy Bucklers to your hand.",
+      "effects": [
+        {
+          "op": "create",
+          "id": "AlchemyBlade",
+          "amount": [
+            2,
+            2
+          ]
+        },
+        {
+          "op": "create",
+          "id": "AlchemyBuckler",
+          "amount": [
+            2,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "startingDeck": {
+    "AutomailStrike": 4,
+    "StoneGuard": 4,
+    "Deconstruct": 1,
+    "QuickTransmute": 1
+  },
+  "materialCap": 12
+}

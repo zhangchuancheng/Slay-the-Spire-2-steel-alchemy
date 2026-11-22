@@ -1,0 +1,9 @@
+{
+  "number": 14,
+  "id": "StoneRampart",
+  "name": "石造壁垒",
+  "file": "14-StoneRampart.png",
+  "source": "generated-image/exec-27d55d94-1582-43cb-8e21-4ac6fee714ed.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

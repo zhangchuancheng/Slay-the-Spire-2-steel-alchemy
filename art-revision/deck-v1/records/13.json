@@ -1,0 +1,9 @@
+{
+  "number": 13,
+  "id": "SparePlating",
+  "name": "备用装甲",
+  "file": "13-SparePlating.png",
+  "source": "generated-image/exec-417d10a2-b9ae-4956-9ef4-d2dcefaf48ce.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

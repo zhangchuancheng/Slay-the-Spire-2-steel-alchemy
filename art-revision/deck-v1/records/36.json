@@ -1,0 +1,9 @@
+{
+  "number": 36,
+  "id": "ArmamentRack",
+  "name": "临时武库",
+  "file": "36-ArmamentRack.png",
+  "source": "generated-image/exec-e1c563cd-f1f5-4be0-89e4-e8ab7ed15298.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

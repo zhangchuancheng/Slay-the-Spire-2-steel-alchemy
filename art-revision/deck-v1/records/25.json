@@ -1,0 +1,9 @@
+{
+  "number": 25,
+  "id": "ShieldMold",
+  "name": "盾牌铸模",
+  "file": "25-ShieldMold.png",
+  "source": "generated-image/exec-d319795d-ac13-4d46-8b50-460ebda1fc35.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

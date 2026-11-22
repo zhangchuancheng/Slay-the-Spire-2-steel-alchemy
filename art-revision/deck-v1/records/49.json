@@ -1,0 +1,9 @@
+{
+  "number": 49,
+  "id": "FineSeparation",
+  "name": "精密分离",
+  "file": "49-FineSeparation.png",
+  "source": "generated-image/exec-bebee90c-1b19-4068-a635-30c1f1f828d9.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

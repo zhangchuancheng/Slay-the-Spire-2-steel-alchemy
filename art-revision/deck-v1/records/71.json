@@ -1,0 +1,9 @@
+{
+  "number": 71,
+  "id": "HumanHands",
+  "name": "人的双手",
+  "file": "71-HumanHands.png",
+  "source": "generated-image/exec-18b20e9d-deb3-4fef-8993-8adbc240aaad.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

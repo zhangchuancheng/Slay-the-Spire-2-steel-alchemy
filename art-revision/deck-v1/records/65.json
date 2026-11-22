@@ -1,0 +1,9 @@
+{
+  "number": 65,
+  "id": "CityOfStone",
+  "name": "石之城",
+  "file": "65-CityOfStone.png",
+  "source": "generated-image/exec-23517476-b479-4d25-8d0f-ea359377ec33.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

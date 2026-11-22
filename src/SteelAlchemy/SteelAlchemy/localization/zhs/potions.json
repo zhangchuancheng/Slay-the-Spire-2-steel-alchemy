@@ -1,0 +1,8 @@
+{
+  "STEELALCHEMY-MATERIAL_VIAL.title": "材料试剂",
+  "STEELALCHEMY-MATERIAL_VIAL.description": "获得{V0:diff()}材料。",
+  "STEELALCHEMY-QUICKSET_MORTAR.title": "速凝石浆",
+  "STEELALCHEMY-QUICKSET_MORTAR.description": "获得{V0:diff()}点格挡。\n下回合开始时获得{V1:diff()}点格挡。",
+  "STEELALCHEMY-POCKET_FOUNDRY.title": "便携熔炉",
+  "STEELALCHEMY-POCKET_FOUNDRY.description": "将{V0:diff()}张[gold]炼成短刃[/gold]加入手牌。\n将{V1:diff()}张[gold]炼成圆盾[/gold]加入手牌。"
+}

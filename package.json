@@ -1,0 +1,10 @@
+{
+  "name": "steel-alchemy-content",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node tools/generate-content.mjs",
+    "validate": "node tools/validate-content.mjs"
+  }
+}

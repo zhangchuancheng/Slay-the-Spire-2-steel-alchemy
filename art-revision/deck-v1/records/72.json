@@ -1,0 +1,9 @@
+{
+  "number": 72,
+  "id": "NorthernFortress",
+  "name": "北方要塞",
+  "file": "72-NorthernFortress.png",
+  "source": "generated-image/exec-32084f6a-5cfe-40c1-b12b-bfa655e0fdba.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

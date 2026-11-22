@@ -1,0 +1,9 @@
+{
+  "number": 37,
+  "id": "Counterweight",
+  "name": "配重调校",
+  "file": "37-Counterweight.png",
+  "source": "generated-image/exec-848d6fec-5991-4737-9abe-a8caf217b4da.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

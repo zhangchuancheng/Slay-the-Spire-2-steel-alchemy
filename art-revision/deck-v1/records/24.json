@@ -1,0 +1,9 @@
+{
+  "number": 24,
+  "id": "RapidCasting",
+  "name": "快速铸造",
+  "file": "24-RapidCasting.png",
+  "source": "generated-image/exec-cf1d0230-a144-4968-8290-9f91535da89d.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

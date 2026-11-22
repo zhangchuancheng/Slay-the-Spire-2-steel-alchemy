@@ -1,0 +1,9 @@
+{
+  "number": 5,
+  "id": "MetalJab",
+  "name": "钢铁直拳",
+  "file": "05-MetalJab.png",
+  "source": "generated-image/exec-891de2ae-4c5b-467c-bfb6-99168ec8fd97.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

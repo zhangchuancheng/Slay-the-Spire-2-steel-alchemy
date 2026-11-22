@@ -1,0 +1,9 @@
+{
+  "number": 26,
+  "id": "StoneShard",
+  "name": "石片投掷",
+  "file": "26-StoneShard.png",
+  "source": "generated-image/exec-6096082a-3548-4e4c-bf2d-04af184820ec.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

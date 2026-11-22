@@ -1,0 +1,9 @@
+{
+  "number": 83,
+  "id": "ExchangeSignal",
+  "name": "交换信号",
+  "file": "83-ExchangeSignal.png",
+  "source": "generated-image/exec-bad93b59-a6b7-4e66-9baf-dee8716a024f.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

@@ -1,0 +1,9 @@
+{
+  "number": 54,
+  "id": "Reforge",
+  "name": "拆解再铸",
+  "file": "54-Reforge.png",
+  "source": "generated-image/exec-128972e5-0fb1-405d-97f5-5e624d3a8904.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

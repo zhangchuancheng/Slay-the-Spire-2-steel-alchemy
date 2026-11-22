@@ -1,0 +1,9 @@
+{
+  "number": 12,
+  "id": "MeasuredPunch",
+  "name": "试探一拳",
+  "file": "12-MeasuredPunch.png",
+  "source": "generated-image/exec-03392f1a-6c22-4c97-bf35-88155163af05.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

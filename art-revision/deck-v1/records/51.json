@@ -1,0 +1,9 @@
+{
+  "number": 51,
+  "id": "EquivalentFuel",
+  "name": "等价燃料",
+  "file": "51-EquivalentFuel.png",
+  "source": "generated-image/exec-a2a193f4-f76c-49ea-a4b2-38e9bb718b13.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

@@ -1,0 +1,9 @@
+{
+  "number": 48,
+  "id": "ClosedLoop",
+  "name": "闭合循环",
+  "file": "48-ClosedLoop.png",
+  "source": "generated-image/exec-4b539058-41b3-4fe5-8298-3383af343a6d.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

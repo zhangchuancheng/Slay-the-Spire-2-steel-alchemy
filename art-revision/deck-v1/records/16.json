@@ -1,0 +1,9 @@
+{
+  "number": 16,
+  "id": "Patchwork",
+  "name": "就地修补",
+  "file": "16-Patchwork.png",
+  "source": "generated-image/exec-c7d5d829-c07c-4bc6-9a21-cc5dd43caf99.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

@@ -1,0 +1,9 @@
+{
+  "number": 23,
+  "id": "TemperedEdge",
+  "name": "淬火刃口",
+  "file": "23-TemperedEdge.png",
+  "source": "generated-image/exec-e7ac240f-bbd0-4842-b4c4-dba7962c5108.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

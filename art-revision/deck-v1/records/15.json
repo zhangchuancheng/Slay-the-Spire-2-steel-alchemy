@@ -1,0 +1,9 @@
+{
+  "number": 15,
+  "id": "Brace",
+  "name": "稳住重心",
+  "file": "15-Brace.png",
+  "source": "generated-image/exec-17690964-3ba6-45b8-af2d-aff0f047e665.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

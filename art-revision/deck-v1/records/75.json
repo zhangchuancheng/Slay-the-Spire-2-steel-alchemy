@@ -1,0 +1,9 @@
+{
+  "number": 75,
+  "id": "Spanner",
+  "name": "维修扳手",
+  "file": "75-Spanner.png",
+  "source": "generated-image/exec-f1a2eebc-4ab4-43d0-84d4-4ec136cd80e0.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

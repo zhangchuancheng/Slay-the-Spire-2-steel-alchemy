@@ -1,0 +1,9 @@
+{
+  "number": 6,
+  "id": "ElbowDrive",
+  "name": "双重肘击",
+  "file": "06-ElbowDrive.png",
+  "source": "generated-image/exec-aff411d1-60e6-42a6-aaec-df9242fdf9d6.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

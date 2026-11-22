@@ -1,0 +1,9 @@
+{
+  "number": 45,
+  "id": "EmergencyRebuild",
+  "name": "紧急重建",
+  "file": "45-EmergencyRebuild.png",
+  "source": "generated-image/exec-8c0a272e-6e9a-4d14-aec5-44d076f493ac.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

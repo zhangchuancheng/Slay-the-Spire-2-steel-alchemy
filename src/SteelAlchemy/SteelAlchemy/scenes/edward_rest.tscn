@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Texture2D" path="res://SteelAlchemy/images/characters/edward.png" id="1"]
+[node name="EdwardRest" type="Node2D"]
+[node name="ControlRoot" type="Control" parent="."]
+mouse_filter = 2
+[node name="Hitbox" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+offset_left = -90.0
+offset_top = -240.0
+offset_right = 90.0
+offset_bottom = 20.0
+mouse_filter = 2
+[node name="Visuals" type="Sprite2D" parent="ControlRoot"]
+position = Vector2(0, -115)
+scale = Vector2(0.17, 0.17)
+texture = ExtResource("1")

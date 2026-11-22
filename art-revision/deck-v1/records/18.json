@@ -1,0 +1,9 @@
+{
+  "number": 18,
+  "id": "ReadTheGrain",
+  "name": "辨识纹理",
+  "file": "18-ReadTheGrain.png",
+  "source": "generated-image/exec-ab62b54a-4fde-4e47-a056-ab4709028087.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

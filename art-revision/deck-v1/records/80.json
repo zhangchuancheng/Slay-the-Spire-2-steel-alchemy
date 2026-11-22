@@ -1,0 +1,9 @@
+{
+  "number": 80,
+  "id": "PeoplesAlchemist",
+  "name": "人民的炼金术师",
+  "file": "80-PeoplesAlchemist.png",
+  "source": "generated-image/exec-af45c2b1-a0cc-41cc-8976-fb3b70c29a73.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

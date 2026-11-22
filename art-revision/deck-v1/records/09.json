@@ -1,0 +1,9 @@
+{
+  "number": 9,
+  "id": "GroundSpike",
+  "name": "地刺",
+  "file": "09-GroundSpike.png",
+  "source": "generated-image/exec-572c44a0-9dcf-4c7e-9423-d52f3f35231a.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

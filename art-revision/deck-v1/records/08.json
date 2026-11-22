@@ -1,0 +1,9 @@
+{
+  "number": 8,
+  "id": "RecastBlade",
+  "name": "重铸刃锋",
+  "file": "08-RecastBlade.png",
+  "source": "generated-image/exec-8f0e0a95-c6a5-4a8f-aaca-9a0494ef0841.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}
