@@ -1,0 +1,20 @@
+.godot/
+bin/
+obj/
+local.props
+*.user
+*.log
+artifacts/
+node_modules/
+
+# Distributable archives are attached to GitHub Releases.
+*.zip
+
+# Keep local review drafts; version the final card-art set and its references.
+/card-cover-review/
+/art-revision/*
+!/art-revision/deck-v1/
+!/art-revision/STYLE_GUIDE.md
+!/art-revision/style-reference-user-approved.png
+!/art-revision/02-stone-guard-v1.png
+!/art-revision/02-stone-guard-v1-notes.md

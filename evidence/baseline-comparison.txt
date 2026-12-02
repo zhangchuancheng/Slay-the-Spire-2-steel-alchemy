@@ -1,0 +1,6 @@
+Unmodified game, --nomods, same installed build:
+[INFO] 'nomods' passed as executable argument, skipping mod initialization
+[INFO] [Startup] Time to main menu (Godot ticks): 3750ms
+[INFO] [Startup] Time to main menu: 3,825ms
+ERROR: Invalid Task ID
+ERROR: 61 resources still in use at exit (run with --verbose for details).

@@ -1,0 +1,70 @@
+[gd_scene load_steps=8 format=3]
+[ext_resource type="Texture2D" path="res://SteelAlchemy/images/characters/edward.png" id="1"]
+[sub_resource type="Animation" id="idle"]
+resource_name = "Idle"
+length = 2.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/path = NodePath("Visuals:position")
+tracks/0/interp = 1
+tracks/0/enabled = true
+tracks/0/keys = {"times": PackedFloat32Array(0,1.2,2.4), "transitions": PackedFloat32Array(1,1,1), "update": 0, "values": [Vector2(0, -161), Vector2(0, -165), Vector2(0, -161)]}
+
+[sub_resource type="Animation" id="attack"]
+resource_name = "Attack"
+length = 0.45
+loop_mode = 0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Visuals:position")
+tracks/0/interp = 1
+tracks/0/enabled = true
+tracks/0/keys = {"times": PackedFloat32Array(0,0.1,0.2,0.45), "transitions": PackedFloat32Array(1,1,1,1), "update": 0, "values": [Vector2(0, -161), Vector2(-15, -164), Vector2(60, -156), Vector2(0, -161)]}
+
+[sub_resource type="Animation" id="cast"]
+resource_name = "Cast"
+length = 0.55
+loop_mode = 0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Visuals:modulate")
+tracks/0/interp = 1
+tracks/0/enabled = true
+tracks/0/keys = {"times": PackedFloat32Array(0,0.22,0.55), "transitions": PackedFloat32Array(1,1,1), "update": 0, "values": [Color(1,1,1,1), Color(1.6,1.5,0.9,1), Color(1,1,1,1)]}
+
+[sub_resource type="Animation" id="hit"]
+resource_name = "Hit"
+length = 0.35
+loop_mode = 0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Visuals:position")
+tracks/0/interp = 1
+tracks/0/enabled = true
+tracks/0/keys = {"times": PackedFloat32Array(0,0.08,0.35), "transitions": PackedFloat32Array(1,1,1), "update": 0, "values": [Vector2(0,-161), Vector2(-23,-158), Vector2(0,-161)]}
+
+[sub_resource type="Animation" id="dead"]
+resource_name = "Dead"
+length = 1.1
+loop_mode = 0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Visuals:modulate")
+tracks/0/interp = 1
+tracks/0/enabled = true
+tracks/0/keys = {"times": PackedFloat32Array(0,1.1), "transitions": PackedFloat32Array(1,1), "update": 0, "values": [Color(1,1,1,1), Color(0.4,0.4,0.4,0)]}
+
+[sub_resource type="AnimationLibrary" id="library"]
+_data = {"Idle": SubResource("idle"), "Attack": SubResource("attack"), "Cast": SubResource("cast"), "Hit": SubResource("hit"), "Dead": SubResource("dead")}
+[node name="Edward" type="Node2D"]
+[node name="Visuals" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, -161)
+scale = Vector2(0.21, 0.21)
+texture = ExtResource("1")
+[node name="Bounds" type="Control" parent="."]
+unique_name_in_owner = true
+offset_left = -95.0
+offset_top = -300.0
+offset_right = 95.0
+offset_bottom = -6.0
+mouse_filter = 2
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {&"": SubResource("library")}
+autoplay = "Idle"

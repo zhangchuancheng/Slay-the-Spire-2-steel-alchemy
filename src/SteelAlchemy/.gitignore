@@ -1,0 +1,20 @@
+# Godot 4+
+.godot/
+.nomedia
+
+
+# godot-spine extension
+bin/
+
+# C# project cache files
+Properties/
+packages/
+
+# Shared build settings are versioned; machine-specific paths use local.props.
+
+# Visual Studio
+.vs/
+
+# Rider
+.idea/
+*.sln.DotSettings.user

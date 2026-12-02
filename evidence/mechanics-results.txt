@@ -1,0 +1,366 @@
+PASS 273 material boundary combinations; no negative balances or overflow
+PASS Runtime material cap = 12
+PASS Insufficient payment is atomic
+PASS Exact payment removes zero material status
+PASS Starting relic grants 2 material at combat start
+PASS Decomposition accepts ordinary attacks and rejects tokens
+PASS Cancel decomposition preserves card, material and first-use bonus
+PASS Selected card exhausts; first decomposition gives 1 + 1 material
+PASS Starting relic bonus only once per turn
+PASS First-decomposition bonus resets next turn
+PASS Reclaim returns selected ordinary exhausted card
+PASS Status, curse and power cards cannot be recycled
+PASS At zero material base damage occurs without bonus or transmutation count
+PASS Exact material pays once and grants bonus block
+PASS Upgraded transmutation uses upgraded values
+PASS Normal manual action accepted with 3 energy
+PASS Manual card play spends 1 energy and 1 material
+PASS Normal card cannot be played without energy
+PASS Spare Bolt triggers on fifth attack
+PASS Maintenance Oil triggers once per turn for tokens
+PASS Travel Wrench victory hook heals 2
+PASS Alchemists Chalk draws two after first successful decomposition
+PASS Armorer Gloves grants vigor after spending 3 material
+PASS Brothers Sketch creates dust after a mixed turn
+PASS Red Coat adds 5 block only to first transmutation
+PASS Workshop Ledger draws on third transmutation
+PASS Winrys Toolkit adds 2 energy once per combat
+PASS Unfinished Portrait restores HP and material at half HP
+PASS Unfinished Portrait does not repeat in same combat
+PASS Equivalent Scale spends 2 without counting transmutation
+PASS Equivalent Scale low-material branch grants 1
+PASS No Circle Needed refunds only first two transmutations
+PASS Counterweight grants temporary strength
+PASS Temporary strength is removed at turn end
+PASS Bulwark engine adds block per transmutation
+PASS Custom engine saved properties round-trip
+PASS Dusty Tome offers an Edward ancient card
+PASS MaterialVial inventory acquisition
+PASS MaterialVial actual potion effect and consumption
+PASS MaterialVial removed after use
+PASS QuicksetMortar inventory acquisition
+PASS QuicksetMortar actual potion effect and consumption
+PASS QuicksetMortar removed after use
+PASS PocketFoundry inventory acquisition
+PASS PocketFoundry actual potion effect and consumption
+PASS PocketFoundry removed after use
+PASS Card matrix AutomailStrike material=0: executed without exception, bounded resource
+PASS Card matrix AutomailStrike material=12: executed without exception, bounded resource
+PASS Card matrix AutomailStrike+ material=0: executed without exception, bounded resource
+PASS Card matrix AutomailStrike+ material=12: executed without exception, bounded resource
+PASS Card matrix StoneGuard material=0: executed without exception, bounded resource
+PASS Card matrix StoneGuard material=12: executed without exception, bounded resource
+PASS Card matrix StoneGuard+ material=0: executed without exception, bounded resource
+PASS Card matrix StoneGuard+ material=12: executed without exception, bounded resource
+PASS Card matrix Deconstruct material=0: executed without exception, bounded resource
+PASS Card matrix Deconstruct material=12: executed without exception, bounded resource
+PASS Card matrix Deconstruct+ material=0: executed without exception, bounded resource
+PASS Card matrix Deconstruct+ material=12: executed without exception, bounded resource
+PASS Card matrix QuickTransmute material=0: executed without exception, bounded resource
+PASS Card matrix QuickTransmute material=12: executed without exception, bounded resource
+PASS Card matrix QuickTransmute+ material=0: executed without exception, bounded resource
+PASS Card matrix QuickTransmute+ material=12: executed without exception, bounded resource
+PASS Card matrix MetalJab material=0: executed without exception, bounded resource
+PASS Card matrix MetalJab material=12: executed without exception, bounded resource
+PASS Card matrix MetalJab+ material=0: executed without exception, bounded resource
+PASS Card matrix MetalJab+ material=12: executed without exception, bounded resource
+PASS Card matrix ElbowDrive material=0: executed without exception, bounded resource
+PASS Card matrix ElbowDrive material=12: executed without exception, bounded resource
+PASS Card matrix ElbowDrive+ material=0: executed without exception, bounded resource
+PASS Card matrix ElbowDrive+ material=12: executed without exception, bounded resource
+PASS Card matrix RivetShot material=0: executed without exception, bounded resource
+PASS Card matrix RivetShot material=12: executed without exception, bounded resource
+PASS Card matrix RivetShot+ material=0: executed without exception, bounded resource
+PASS Card matrix RivetShot+ material=12: executed without exception, bounded resource
+PASS Card matrix RecastBlade material=0: executed without exception, bounded resource
+PASS Card matrix RecastBlade material=12: executed without exception, bounded resource
+PASS Card matrix RecastBlade+ material=0: executed without exception, bounded resource
+PASS Card matrix RecastBlade+ material=12: executed without exception, bounded resource
+PASS Card matrix GroundSpike material=0: executed without exception, bounded resource
+PASS Card matrix GroundSpike material=12: executed without exception, bounded resource
+PASS Card matrix GroundSpike+ material=0: executed without exception, bounded resource
+PASS Card matrix GroundSpike+ material=12: executed without exception, bounded resource
+PASS Card matrix SweepingChain material=0: executed without exception, bounded resource
+PASS Card matrix SweepingChain material=12: executed without exception, bounded resource
+PASS Card matrix SweepingChain+ material=0: executed without exception, bounded resource
+PASS Card matrix SweepingChain+ material=12: executed without exception, bounded resource
+PASS Card matrix JointLock material=0: executed without exception, bounded resource
+PASS Card matrix JointLock material=12: executed without exception, bounded resource
+PASS Card matrix JointLock+ material=0: executed without exception, bounded resource
+PASS Card matrix JointLock+ material=12: executed without exception, bounded resource
+PASS Card matrix MeasuredPunch material=0: executed without exception, bounded resource
+PASS Card matrix MeasuredPunch material=12: executed without exception, bounded resource
+PASS Card matrix MeasuredPunch+ material=0: executed without exception, bounded resource
+PASS Card matrix MeasuredPunch+ material=12: executed without exception, bounded resource
+PASS Card matrix SparePlating material=0: executed without exception, bounded resource
+PASS Card matrix SparePlating material=12: executed without exception, bounded resource
+PASS Card matrix SparePlating+ material=0: executed without exception, bounded resource
+PASS Card matrix SparePlating+ material=12: executed without exception, bounded resource
+PASS Card matrix StoneRampart material=0: executed without exception, bounded resource
+PASS Card matrix StoneRampart material=12: executed without exception, bounded resource
+PASS Card matrix StoneRampart+ material=0: executed without exception, bounded resource
+PASS Card matrix StoneRampart+ material=12: executed without exception, bounded resource
+PASS Card matrix Brace material=0: executed without exception, bounded resource
+PASS Card matrix Brace material=12: executed without exception, bounded resource
+PASS Card matrix Brace+ material=0: executed without exception, bounded resource
+PASS Card matrix Brace+ material=12: executed without exception, bounded resource
+PASS Card matrix Patchwork material=0: executed without exception, bounded resource
+PASS Card matrix Patchwork material=12: executed without exception, bounded resource
+PASS Card matrix Patchwork+ material=0: executed without exception, bounded resource
+PASS Card matrix Patchwork+ material=12: executed without exception, bounded resource
+PASS Card matrix EmergencyWall material=0: executed without exception, bounded resource
+PASS Card matrix EmergencyWall material=12: executed without exception, bounded resource
+PASS Card matrix EmergencyWall+ material=0: executed without exception, bounded resource
+PASS Card matrix EmergencyWall+ material=12: executed without exception, bounded resource
+PASS Card matrix ReadTheGrain material=0: executed without exception, bounded resource
+PASS Card matrix ReadTheGrain material=12: executed without exception, bounded resource
+PASS Card matrix ReadTheGrain+ material=0: executed without exception, bounded resource
+PASS Card matrix ReadTheGrain+ material=12: executed without exception, bounded resource
+PASS Card matrix ScrapGathering material=0: executed without exception, bounded resource
+PASS Card matrix ScrapGathering material=12: executed without exception, bounded resource
+PASS Card matrix ScrapGathering+ material=0: executed without exception, bounded resource
+PASS Card matrix ScrapGathering+ material=12: executed without exception, bounded resource
+PASS Card matrix BreakDown material=0: executed without exception, bounded resource
+PASS Card matrix BreakDown material=12: executed without exception, bounded resource
+PASS Card matrix BreakDown+ material=0: executed without exception, bounded resource
+PASS Card matrix BreakDown+ material=12: executed without exception, bounded resource
+PASS Card matrix ExchangeNotes material=0: executed without exception, bounded resource
+PASS Card matrix ExchangeNotes material=12: executed without exception, bounded resource
+PASS Card matrix ExchangeNotes+ material=0: executed without exception, bounded resource
+PASS Card matrix ExchangeNotes+ material=12: executed without exception, bounded resource
+PASS Card matrix PocketTools material=0: executed without exception, bounded resource
+PASS Card matrix PocketTools material=12: executed without exception, bounded resource
+PASS Card matrix PocketTools+ material=0: executed without exception, bounded resource
+PASS Card matrix PocketTools+ material=12: executed without exception, bounded resource
+PASS Card matrix TemperedEdge material=0: executed without exception, bounded resource
+PASS Card matrix TemperedEdge material=12: executed without exception, bounded resource
+PASS Card matrix TemperedEdge+ material=0: executed without exception, bounded resource
+PASS Card matrix TemperedEdge+ material=12: executed without exception, bounded resource
+PASS Card matrix RapidCasting material=0: executed without exception, bounded resource
+PASS Card matrix RapidCasting material=12: executed without exception, bounded resource
+PASS Card matrix RapidCasting+ material=0: executed without exception, bounded resource
+PASS Card matrix RapidCasting+ material=12: executed without exception, bounded resource
+PASS Card matrix ShieldMold material=0: executed without exception, bounded resource
+PASS Card matrix ShieldMold material=12: executed without exception, bounded resource
+PASS Card matrix ShieldMold+ material=0: executed without exception, bounded resource
+PASS Card matrix ShieldMold+ material=12: executed without exception, bounded resource
+PASS Card matrix StoneShard material=0: executed without exception, bounded resource
+PASS Card matrix StoneShard material=12: executed without exception, bounded resource
+PASS Card matrix StoneShard+ material=0: executed without exception, bounded resource
+PASS Card matrix StoneShard+ material=12: executed without exception, bounded resource
+PASS Card matrix GoodFooting material=0: executed without exception, bounded resource
+PASS Card matrix GoodFooting material=12: executed without exception, bounded resource
+PASS Card matrix GoodFooting+ material=0: executed without exception, bounded resource
+PASS Card matrix GoodFooting+ material=12: executed without exception, bounded resource
+PASS Card matrix SecondThought material=0: executed without exception, bounded resource
+PASS Card matrix SecondThought material=12: executed without exception, bounded resource
+PASS Card matrix SecondThought+ material=0: executed without exception, bounded resource
+PASS Card matrix SecondThought+ material=12: executed without exception, bounded resource
+PASS Card matrix AutomailRush material=0: executed without exception, bounded resource
+PASS Card matrix AutomailRush material=12: executed without exception, bounded resource
+PASS Card matrix AutomailRush+ material=0: executed without exception, bounded resource
+PASS Card matrix AutomailRush+ material=12: executed without exception, bounded resource
+PASS Card matrix BladeExtension material=0: executed without exception, bounded resource
+PASS Card matrix BladeExtension material=12: executed without exception, bounded resource
+PASS Card matrix BladeExtension+ material=0: executed without exception, bounded resource
+PASS Card matrix BladeExtension+ material=12: executed without exception, bounded resource
+PASS Card matrix CrossCounter material=0: executed without exception, bounded resource
+PASS Card matrix CrossCounter material=12: executed without exception, bounded resource
+PASS Card matrix CrossCounter+ material=0: executed without exception, bounded resource
+PASS Card matrix CrossCounter+ material=12: executed without exception, bounded resource
+PASS Card matrix MagneticVolley material=0: executed without exception, bounded resource
+PASS Card matrix MagneticVolley material=12: executed without exception, bounded resource
+PASS Card matrix MagneticVolley+ material=0: executed without exception, bounded resource
+PASS Card matrix MagneticVolley+ material=12: executed without exception, bounded resource
+PASS Card matrix RedCoatFeint material=0: executed without exception, bounded resource
+PASS Card matrix RedCoatFeint material=12: executed without exception, bounded resource
+PASS Card matrix RedCoatFeint+ material=0: executed without exception, bounded resource
+PASS Card matrix RedCoatFeint+ material=12: executed without exception, bounded resource
+PASS Card matrix PressurePoint material=0: executed without exception, bounded resource
+PASS Card matrix PressurePoint material=12: executed without exception, bounded resource
+PASS Card matrix PressurePoint+ material=0: executed without exception, bounded resource
+PASS Card matrix PressurePoint+ material=12: executed without exception, bounded resource
+PASS Card matrix SteelSequence material=0: executed without exception, bounded resource
+PASS Card matrix SteelSequence material=12: executed without exception, bounded resource
+PASS Card matrix SteelSequence+ material=0: executed without exception, bounded resource
+PASS Card matrix SteelSequence+ material=12: executed without exception, bounded resource
+PASS Card matrix ArmamentRack material=0: executed without exception, bounded resource
+PASS Card matrix ArmamentRack material=12: executed without exception, bounded resource
+PASS Card matrix ArmamentRack+ material=0: executed without exception, bounded resource
+PASS Card matrix ArmamentRack+ material=12: executed without exception, bounded resource
+PASS Card matrix Counterweight material=0: executed without exception, bounded resource
+PASS Card matrix Counterweight material=12: executed without exception, bounded resource
+PASS Card matrix Counterweight+ material=0: executed without exception, bounded resource
+PASS Card matrix Counterweight+ material=12: executed without exception, bounded resource
+PASS Card matrix TemperedAutomail material=0: executed without exception, bounded resource
+PASS Card matrix TemperedAutomail material=12: executed without exception, bounded resource
+PASS Card matrix TemperedAutomail+ material=0: executed without exception, bounded resource
+PASS Card matrix TemperedAutomail+ material=12: executed without exception, bounded resource
+PASS Card matrix LivingBulwark material=0: executed without exception, bounded resource
+PASS Card matrix LivingBulwark material=12: executed without exception, bounded resource
+PASS Card matrix LivingBulwark+ material=0: executed without exception, bounded resource
+PASS Card matrix LivingBulwark+ material=12: executed without exception, bounded resource
+PASS Card matrix StonePillars material=0: executed without exception, bounded resource
+PASS Card matrix StonePillars material=12: executed without exception, bounded resource
+PASS Card matrix StonePillars+ material=0: executed without exception, bounded resource
+PASS Card matrix StonePillars+ material=12: executed without exception, bounded resource
+PASS Card matrix RubbleShield material=0: executed without exception, bounded resource
+PASS Card matrix RubbleShield material=12: executed without exception, bounded resource
+PASS Card matrix RubbleShield+ material=0: executed without exception, bounded resource
+PASS Card matrix RubbleShield+ material=12: executed without exception, bounded resource
+PASS Card matrix ReinforcedFrame material=0: executed without exception, bounded resource
+PASS Card matrix ReinforcedFrame material=12: executed without exception, bounded resource
+PASS Card matrix ReinforcedFrame+ material=0: executed without exception, bounded resource
+PASS Card matrix ReinforcedFrame+ material=12: executed without exception, bounded resource
+PASS Card matrix GuardedExchange material=0: executed without exception, bounded resource
+PASS Card matrix GuardedExchange material=12: executed without exception, bounded resource
+PASS Card matrix GuardedExchange+ material=0: executed without exception, bounded resource
+PASS Card matrix GuardedExchange+ material=12: executed without exception, bounded resource
+PASS Card matrix SeismicReversal material=0: executed without exception, bounded resource
+PASS Card matrix SeismicReversal material=12: executed without exception, bounded resource
+PASS Card matrix SeismicReversal+ material=0: executed without exception, bounded resource
+PASS Card matrix SeismicReversal+ material=12: executed without exception, bounded resource
+PASS Card matrix EmergencyRebuild material=0: executed without exception, bounded resource
+PASS Card matrix EmergencyRebuild material=12: executed without exception, bounded resource
+PASS Card matrix EmergencyRebuild+ material=0: executed without exception, bounded resource
+PASS Card matrix EmergencyRebuild+ material=12: executed without exception, bounded resource
+PASS Card matrix FortressBlueprint material=0: executed without exception, bounded resource
+PASS Card matrix FortressBlueprint material=12: executed without exception, bounded resource
+PASS Card matrix FortressBlueprint+ material=0: executed without exception, bounded resource
+PASS Card matrix FortressBlueprint+ material=12: executed without exception, bounded resource
+PASS Card matrix EfficientHands material=0: executed without exception, bounded resource
+PASS Card matrix EfficientHands material=12: executed without exception, bounded resource
+PASS Card matrix EfficientHands+ material=0: executed without exception, bounded resource
+PASS Card matrix EfficientHands+ material=12: executed without exception, bounded resource
+PASS Card matrix ClosedLoop material=0: executed without exception, bounded resource
+PASS Card matrix ClosedLoop material=12: executed without exception, bounded resource
+PASS Card matrix ClosedLoop+ material=0: executed without exception, bounded resource
+PASS Card matrix ClosedLoop+ material=12: executed without exception, bounded resource
+PASS Card matrix FineSeparation material=0: executed without exception, bounded resource
+PASS Card matrix FineSeparation material=12: executed without exception, bounded resource
+PASS Card matrix FineSeparation+ material=0: executed without exception, bounded resource
+PASS Card matrix FineSeparation+ material=12: executed without exception, bounded resource
+PASS Card matrix Reclamation material=0: executed without exception, bounded resource
+PASS Card matrix Reclamation material=12: executed without exception, bounded resource
+PASS Card matrix Reclamation+ material=0: executed without exception, bounded resource
+PASS Card matrix Reclamation+ material=12: executed without exception, bounded resource
+PASS Card matrix EquivalentFuel material=0: executed without exception, bounded resource
+PASS Card matrix EquivalentFuel material=12: executed without exception, bounded resource
+PASS Card matrix EquivalentFuel+ material=0: executed without exception, bounded resource
+PASS Card matrix EquivalentFuel+ material=12: executed without exception, bounded resource
+PASS Card matrix QuickStudy material=0: executed without exception, bounded resource
+PASS Card matrix QuickStudy material=12: executed without exception, bounded resource
+PASS Card matrix QuickStudy+ material=0: executed without exception, bounded resource
+PASS Card matrix QuickStudy+ material=12: executed without exception, bounded resource
+PASS Card matrix BlueprintCache material=0: executed without exception, bounded resource
+PASS Card matrix BlueprintCache material=12: executed without exception, bounded resource
+PASS Card matrix BlueprintCache+ material=0: executed without exception, bounded resource
+PASS Card matrix BlueprintCache+ material=12: executed without exception, bounded resource
+PASS Card matrix Reforge material=0: executed without exception, bounded resource
+PASS Card matrix Reforge material=12: executed without exception, bounded resource
+PASS Card matrix Reforge+ material=0: executed without exception, bounded resource
+PASS Card matrix Reforge+ material=12: executed without exception, bounded resource
+PASS Card matrix MolecularInsight material=0: executed without exception, bounded resource
+PASS Card matrix MolecularInsight material=12: executed without exception, bounded resource
+PASS Card matrix MolecularInsight+ material=0: executed without exception, bounded resource
+PASS Card matrix MolecularInsight+ material=12: executed without exception, bounded resource
+PASS Card matrix FieldWorkshop material=0: executed without exception, bounded resource
+PASS Card matrix FieldWorkshop material=12: executed without exception, bounded resource
+PASS Card matrix FieldWorkshop+ material=0: executed without exception, bounded resource
+PASS Card matrix FieldWorkshop+ material=12: executed without exception, bounded resource
+PASS Card matrix NoCircleNeeded material=0: executed without exception, bounded resource
+PASS Card matrix NoCircleNeeded material=12: executed without exception, bounded resource
+PASS Card matrix NoCircleNeeded+ material=0: executed without exception, bounded resource
+PASS Card matrix NoCircleNeeded+ material=12: executed without exception, bounded resource
+PASS Card matrix ForbiddenExchange material=0: executed without exception, bounded resource
+PASS Card matrix ForbiddenExchange material=12: executed without exception, bounded resource
+PASS Card matrix ForbiddenExchange+ material=0: executed without exception, bounded resource
+PASS Card matrix ForbiddenExchange+ material=12: executed without exception, bounded resource
+PASS Card matrix PhilosophersRefusal material=0: executed without exception, bounded resource
+PASS Card matrix PhilosophersRefusal material=12: executed without exception, bounded resource
+PASS Card matrix PhilosophersRefusal+ material=0: executed without exception, bounded resource
+PASS Card matrix PhilosophersRefusal+ material=12: executed without exception, bounded resource
+PASS Card matrix FullmetalAlchemist material=0: executed without exception, bounded resource
+PASS Card matrix FullmetalAlchemist material=12: executed without exception, bounded resource
+PASS Card matrix FullmetalAlchemist+ material=0: executed without exception, bounded resource
+PASS Card matrix FullmetalAlchemist+ material=12: executed without exception, bounded resource
+PASS Card matrix ClapOfCreation material=0: executed without exception, bounded resource
+PASS Card matrix ClapOfCreation material=12: executed without exception, bounded resource
+PASS Card matrix ClapOfCreation+ material=0: executed without exception, bounded resource
+PASS Card matrix ClapOfCreation+ material=12: executed without exception, bounded resource
+PASS Card matrix UnbrokenPromise material=0: executed without exception, bounded resource
+PASS Card matrix UnbrokenPromise material=12: executed without exception, bounded resource
+PASS Card matrix UnbrokenPromise+ material=0: executed without exception, bounded resource
+PASS Card matrix UnbrokenPromise+ material=12: executed without exception, bounded resource
+PASS Card matrix BrothersResolve material=0: executed without exception, bounded resource
+PASS Card matrix BrothersResolve material=12: executed without exception, bounded resource
+PASS Card matrix BrothersResolve+ material=0: executed without exception, bounded resource
+PASS Card matrix BrothersResolve+ material=12: executed without exception, bounded resource
+PASS Card matrix MasterworkArm material=0: executed without exception, bounded resource
+PASS Card matrix MasterworkArm material=12: executed without exception, bounded resource
+PASS Card matrix MasterworkArm+ material=0: executed without exception, bounded resource
+PASS Card matrix MasterworkArm+ material=12: executed without exception, bounded resource
+PASS Card matrix CityOfStone material=0: executed without exception, bounded resource
+PASS Card matrix CityOfStone material=12: executed without exception, bounded resource
+PASS Card matrix CityOfStone+ material=0: executed without exception, bounded resource
+PASS Card matrix CityOfStone+ material=12: executed without exception, bounded resource
+PASS Card matrix Earthshaker material=0: executed without exception, bounded resource
+PASS Card matrix Earthshaker material=12: executed without exception, bounded resource
+PASS Card matrix Earthshaker+ material=0: executed without exception, bounded resource
+PASS Card matrix Earthshaker+ material=12: executed without exception, bounded resource
+PASS Card matrix PerfectReconstruction material=0: executed without exception, bounded resource
+PASS Card matrix PerfectReconstruction material=12: executed without exception, bounded resource
+PASS Card matrix PerfectReconstruction+ material=0: executed without exception, bounded resource
+PASS Card matrix PerfectReconstruction+ material=12: executed without exception, bounded resource
+PASS Card matrix LawOfConservation material=0: executed without exception, bounded resource
+PASS Card matrix LawOfConservation material=12: executed without exception, bounded resource
+PASS Card matrix LawOfConservation+ material=0: executed without exception, bounded resource
+PASS Card matrix LawOfConservation+ material=12: executed without exception, bounded resource
+PASS Card matrix AlchemyWithoutSacrifice material=0: executed without exception, bounded resource
+PASS Card matrix AlchemyWithoutSacrifice material=12: executed without exception, bounded resource
+PASS Card matrix AlchemyWithoutSacrifice+ material=0: executed without exception, bounded resource
+PASS Card matrix AlchemyWithoutSacrifice+ material=12: executed without exception, bounded resource
+PASS Card matrix LastTransmutation material=0: executed without exception, bounded resource
+PASS Card matrix LastTransmutation material=12: executed without exception, bounded resource
+PASS Card matrix LastTransmutation+ material=0: executed without exception, bounded resource
+PASS Card matrix LastTransmutation+ material=12: executed without exception, bounded resource
+PASS Card matrix HumanHands material=0: executed without exception, bounded resource
+PASS Card matrix HumanHands material=12: executed without exception, bounded resource
+PASS Card matrix HumanHands+ material=0: executed without exception, bounded resource
+PASS Card matrix HumanHands+ material=12: executed without exception, bounded resource
+PASS Card matrix NorthernFortress material=0: executed without exception, bounded resource
+PASS Card matrix NorthernFortress material=12: executed without exception, bounded resource
+PASS Card matrix NorthernFortress+ material=0: executed without exception, bounded resource
+PASS Card matrix NorthernFortress+ material=12: executed without exception, bounded resource
+PASS Card matrix AlchemyBlade material=0: executed without exception, bounded resource
+PASS Card matrix AlchemyBlade material=12: executed without exception, bounded resource
+PASS Card matrix AlchemyBlade+ material=0: executed without exception, bounded resource
+PASS Card matrix AlchemyBlade+ material=12: executed without exception, bounded resource
+PASS Card matrix AlchemyBuckler material=0: executed without exception, bounded resource
+PASS Card matrix AlchemyBuckler material=12: executed without exception, bounded resource
+PASS Card matrix AlchemyBuckler+ material=0: executed without exception, bounded resource
+PASS Card matrix AlchemyBuckler+ material=12: executed without exception, bounded resource
+PASS Card matrix Spanner material=0: executed without exception, bounded resource
+PASS Card matrix Spanner material=12: executed without exception, bounded resource
+PASS Card matrix Spanner+ material=0: executed without exception, bounded resource
+PASS Card matrix Spanner+ material=12: executed without exception, bounded resource
+PASS Card matrix StoneLance material=0: executed without exception, bounded resource
+PASS Card matrix StoneLance material=12: executed without exception, bounded resource
+PASS Card matrix StoneLance+ material=0: executed without exception, bounded resource
+PASS Card matrix StoneLance+ material=12: executed without exception, bounded resource
+PASS Card matrix BindingChain material=0: executed without exception, bounded resource
+PASS Card matrix BindingChain material=12: executed without exception, bounded resource
+PASS Card matrix BindingChain+ material=0: executed without exception, bounded resource
+PASS Card matrix BindingChain+ material=12: executed without exception, bounded resource
+PASS Card matrix ReconstructionDust material=0: executed without exception, bounded resource
+PASS Card matrix ReconstructionDust material=12: executed without exception, bounded resource
+PASS Card matrix ReconstructionDust+ material=0: executed without exception, bounded resource
+PASS Card matrix ReconstructionDust+ material=12: executed without exception, bounded resource
+PASS Card matrix AncientEquation material=0: executed without exception, bounded resource
+PASS Card matrix AncientEquation material=12: executed without exception, bounded resource
+PASS Card matrix AncientEquation+ material=0: executed without exception, bounded resource
+PASS Card matrix AncientEquation+ material=12: executed without exception, bounded resource
+PASS Card matrix PeoplesAlchemist material=0: executed without exception, bounded resource
+PASS Card matrix PeoplesAlchemist material=12: executed without exception, bounded resource
+PASS Card matrix PeoplesAlchemist+ material=0: executed without exception, bounded resource
+PASS Card matrix PeoplesAlchemist+ material=12: executed without exception, bounded resource

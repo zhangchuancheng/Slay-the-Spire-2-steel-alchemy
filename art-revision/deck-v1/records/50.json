@@ -1,0 +1,9 @@
+{
+  "number": 50,
+  "id": "Reclamation",
+  "name": "废料回收",
+  "file": "50-Reclamation.png",
+  "source": "C:\\Users\\12396\\.codex\\generated_images\\01a1de05-92dc-79e0-b60d-1b816c11e96b\\exec-8f0e3bc9-6339-4141-b6d0-7362f596daf8.png",
+  "tool": "builtin image_gen",
+  "status": "generated; pending visual review"
+}

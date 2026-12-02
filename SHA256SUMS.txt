@@ -1,0 +1,2 @@
+9b9fc373b0539f22e5900819fed07c941f8a129ce7d3cc9025ebea071b6bc859  SteelAlchemy-0.1.0-Windows.zip
+ba52b51e563359633c05e6e34e4fdc85e9dcad7024562920a4135058d555579c  SteelAlchemy-0.1.0-Source.zip

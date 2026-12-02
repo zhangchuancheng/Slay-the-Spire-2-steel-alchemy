@@ -1,0 +1,10 @@
+Installed ordinary Release build startup:
+[INFO] [SteelAlchemy] SteelAlchemy loaded. Target game: v0.113.1; BaseLib: 3.4.8.
+[INFO] [Startup] Time to main menu (Godot ticks): 6316ms
+[INFO] [Startup] Time to main menu: 6,331ms
+ERROR: Parameter "t" is null.
+ERROR: Invalid Task ID
+ERROR: Invalid Task ID
+ERROR: Invalid Task ID
+ERROR: Invalid Task ID
+[INFO] Preloading 'Common' Complete: assets=825 time_elapsed=1,986ms

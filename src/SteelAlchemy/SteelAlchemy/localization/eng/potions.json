@@ -1,0 +1,8 @@
+{
+  "STEELALCHEMY-MATERIAL_VIAL.title": "Material Vial",
+  "STEELALCHEMY-MATERIAL_VIAL.description": "Gain {V0:diff()} Material.",
+  "STEELALCHEMY-QUICKSET_MORTAR.title": "Quickset Mortar",
+  "STEELALCHEMY-QUICKSET_MORTAR.description": "Gain {V0:diff()} Block.\nGain {V1:diff()} Block at the start of your next turn.",
+  "STEELALCHEMY-POCKET_FOUNDRY.title": "Pocket Foundry",
+  "STEELALCHEMY-POCKET_FOUNDRY.description": "Add {V0:diff()} [gold]Alchemy Blade[/gold] to your hand.\nAdd {V1:diff()} [gold]Alchemy Buckler[/gold] to your hand."
+}

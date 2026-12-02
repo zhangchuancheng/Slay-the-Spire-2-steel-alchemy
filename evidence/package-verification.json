@@ -1,0 +1,47 @@
+{
+  "status": "release-package-valid",
+  "pckEntries": 315,
+  "qaCodeIncluded": false,
+  "files": [
+    {
+      "path": "BaseLib/BaseLib.json",
+      "bytes": 339,
+      "sha256": "25f1af4756a10c8a989f727b6292a494f80aa8fc33bdc638b4d1b2d23a189a40"
+    },
+    {
+      "path": "BaseLib/BaseLib.dll",
+      "bytes": 1137664,
+      "sha256": "cee134554ce4f8ca7d75fcb77fbd28af7ab77f7c8e278e3d224cd106e38e7731"
+    },
+    {
+      "path": "BaseLib/BaseLib.pck",
+      "bytes": 138164,
+      "sha256": "6a1e46c53fd5d8c0e01c2b00f0e9ab7e2d407c0c8064b1b0b1a5ab23bd6111ac"
+    },
+    {
+      "path": "BaseLibCompatibilityHelper/BaseLibCompatibilityHelper.json",
+      "bytes": 319,
+      "sha256": "9dad4cdc47c66d94de8e3e28c203d4d1ecbeb07d04938d7dae48d532acbb0961"
+    },
+    {
+      "path": "BaseLibCompatibilityHelper/BaseLibCompatibilityHelper.dll",
+      "bytes": 5120,
+      "sha256": "aeaed51bfdf69b26a8e803218a16425bc65cfcfe5bb4c5d5c02b4e38157b389e"
+    },
+    {
+      "path": "SteelAlchemy/SteelAlchemy.json",
+      "bytes": 493,
+      "sha256": "f11ce36077bf69e90d77ab91d1cdbb9b17fa268fd51b4af56754071f5bb11128"
+    },
+    {
+      "path": "SteelAlchemy/SteelAlchemy.dll",
+      "bytes": 179712,
+      "sha256": "d09d0cc916b878a793d64ea92ee1e7282cbe36b875b0e0296b08edf29b9320fa"
+    },
+    {
+      "path": "SteelAlchemy/SteelAlchemy.pck",
+      "bytes": 21834352,
+      "sha256": "da6ed29cfc60c82c5311b7e442cbfa059b5db96d5db126aff1588188c48e3b3c"
+    }
+  ]
+}

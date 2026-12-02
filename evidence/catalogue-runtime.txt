@@ -1,0 +1,844 @@
+eng AutomailStrike: Automail Strike :: Deal 6 damage.
+eng AutomailStrike+: Automail Strike+ :: Deal 9 damage.
+eng StoneGuard: Stone Guard :: Gain 5 Block.
+eng StoneGuard+: Stone Guard+ :: Gain 8 Block.
+eng Deconstruct: Deconstruct :: [gold]Decompose[/gold] up to 1 other cards in your hand.
+eng Deconstruct+: Deconstruct+ :: [gold]Decompose[/gold] up to 2 other cards in your hand.
+eng QuickTransmute: Quick Transmute :: Deal 7 damage.
+[gold]Transmute 1[/gold]: Gain 5 Block.
+eng QuickTransmute+: Quick Transmute+ :: Deal 10 damage.
+[gold]Transmute 1[/gold]: Gain 7 Block.
+eng MetalJab: Metal Jab :: Deal 7 damage.
+Gain 1 Material.
+eng MetalJab+: Metal Jab+ :: Deal 10 damage.
+Gain 1 Material.
+eng ElbowDrive: Elbow Drive :: Deal 5 damage 2 times.
+eng ElbowDrive+: Elbow Drive+ :: Deal 7 damage 2 times.
+eng RivetShot: Rivet Shot :: Deal 3 damage.
+[gold]Transmute 1[/gold]: Apply 1 Vulnerable.
+eng RivetShot+: Rivet Shot+ :: Deal 5 damage.
+[gold]Transmute 1[/gold]: Apply 2 Vulnerable.
+eng RecastBlade: Recast Blade :: Deal 9 damage.
+[gold]Transmute 2[/gold]: Deal 6 damage.
+eng RecastBlade+: Recast Blade+ :: Deal 12 damage.
+[gold]Transmute 2[/gold]: Deal 9 damage.
+eng GroundSpike: Ground Spike :: Deal 8 damage.
+[gold]Transmute 1[/gold]: Apply 1 Weak.
+eng GroundSpike+: Ground Spike+ :: Deal 11 damage.
+[gold]Transmute 1[/gold]: Apply 2 Weak.
+eng SweepingChain: Sweeping Chain :: Deal 5 damage to ALL enemies.
+[gold]Transmute 2[/gold]: Deal 4 damage to ALL enemies.
+eng SweepingChain+: Sweeping Chain+ :: Deal 8 damage to ALL enemies.
+[gold]Transmute 2[/gold]: Deal 6 damage to ALL enemies.
+eng JointLock: Joint Lock :: Deal 6 damage.
+Apply 1 Weak.
+eng JointLock+: Joint Lock+ :: Deal 8 damage.
+Apply 2 Weak.
+eng MeasuredPunch: Measured Punch :: Deal 7 damage.
+Draw 1 cards.
+eng MeasuredPunch+: Measured Punch+ :: Deal 10 damage.
+Draw 1 cards.
+eng SparePlating: Spare Plating :: Gain 6 Block.
+Gain 1 Material.
+eng SparePlating+: Spare Plating+ :: Gain 9 Block.
+Gain 1 Material.
+eng StoneRampart: Stone Rampart :: Gain 8 Block.
+[gold]Transmute 2[/gold]: Gain 6 Block.
+eng StoneRampart+: Stone Rampart+ :: Gain 11 Block.
+[gold]Transmute 2[/gold]: Gain 9 Block.
+eng Brace: Brace :: Gain 4 Block.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng Brace+: Brace+ :: Gain 7 Block.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng Patchwork: Patchwork :: Gain 5 Block.
+[gold]Decompose[/gold] up to 1 other cards in your hand.
+eng Patchwork+: Patchwork+ :: Gain 8 Block.
+[gold]Decompose[/gold] up to 1 other cards in your hand.
+eng EmergencyWall: Emergency Wall :: Gain 14 Block.
+[gold]Transmute 2[/gold]: Gain 6 Block at the start of your next turn.
+eng EmergencyWall+: Emergency Wall+ :: Gain 18 Block.
+[gold]Transmute 2[/gold]: Gain 9 Block at the start of your next turn.
+eng ReadTheGrain: Read the Grain :: Draw 2 cards.
+eng ReadTheGrain+: Read the Grain+ :: Draw 3 cards.
+eng ScrapGathering: Scrap Gathering :: Gain 2 Material.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng ScrapGathering+: Scrap Gathering+ :: Gain 3 Material.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng BreakDown: Break Down :: [gold]Decompose[/gold] up to 2 other cards in your hand.
+Draw 1 cards.
+eng BreakDown+: Break Down+ :: [gold]Decompose[/gold] up to 2 other cards in your hand.
+Draw 2 cards.
+eng ExchangeNotes: Exchange Notes :: Draw 2 cards.
+[gold]Decompose[/gold] up to 1 other cards in your hand.
+eng ExchangeNotes+: Exchange Notes+ :: Draw 2 cards.
+[gold]Decompose[/gold] up to 2 other cards in your hand.
+eng PocketTools: Pocket Tools :: Add 1 [gold]Spanner[/gold] to your hand.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng PocketTools+: Pocket Tools+ :: Add 2 [gold]Spanner[/gold] to your hand.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng TemperedEdge: Tempered Edge :: Gain 6 Vigor.
+[gold]Transmute 1[/gold]: Draw 1 cards.
+eng TemperedEdge+: Tempered Edge+ :: Gain 9 Vigor.
+[gold]Transmute 1[/gold]: Draw 1 cards.
+eng RapidCasting: Rapid Casting :: Add 1 [gold]Alchemy Blade[/gold] to your hand.
+[gold]Transmute 1[/gold]: Gain 4 Block.
+eng RapidCasting+: Rapid Casting+ :: Add 2 [gold]Alchemy Blade[/gold] to your hand.
+[gold]Transmute 1[/gold]: Gain 6 Block.
+eng ShieldMold: Shield Mold :: Add 1 [gold]Alchemy Buckler[/gold] to your hand.
+eng ShieldMold+: Shield Mold+ :: Add 2 [gold]Alchemy Buckler[/gold] to your hand.
+eng StoneShard: Stone Shard :: Deal 4 damage.
+Gain 1 Material.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng StoneShard+: Stone Shard+ :: Deal 6 damage.
+Gain 1 Material.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng GoodFooting: Good Footing :: Gain 6 Block.
+Apply 1 Weak.
+[gold]Transmute 1[/gold]: Gain 3 Block.
+eng GoodFooting+: Good Footing+ :: Gain 9 Block.
+Apply 1 Weak.
+[gold]Transmute 1[/gold]: Gain 4 Block.
+eng SecondThought: Second Thought :: Draw 1 cards.
+[gold]Decompose[/gold] up to 1 other cards in your hand.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng SecondThought+: Second Thought+ :: Draw 2 cards.
+[gold]Decompose[/gold] up to 1 other cards in your hand.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng AutomailRush: Automail Rush :: Deal 3 damage 3 times.
+[gold]Transmute 2[/gold]: Deal 3 damage 2 times.
+eng AutomailRush+: Automail Rush+ :: Deal 4 damage 3 times.
+[gold]Transmute 2[/gold]: Deal 4 damage 2 times.
+eng BladeExtension: Blade Extension :: Deal 15 damage.
+[gold]Transmute 3[/gold]: Apply 2 Vulnerable.
+eng BladeExtension+: Blade Extension+ :: Deal 20 damage.
+[gold]Transmute 3[/gold]: Apply 2 Vulnerable.
+eng CrossCounter: Cross Counter :: Gain 8 Block.
+When you take attack damage, deal 4 damage to the attacker. Removed at the start of your next turn.
+eng CrossCounter+: Cross Counter+ :: Gain 11 Block.
+When you take attack damage, deal 6 damage to the attacker. Removed at the start of your next turn.
+eng MagneticVolley: Magnetic Volley :: Deal 3 damage to ALL enemies 2 times.
+[gold]Transmute 2[/gold]: Gain 4 Vigor.
+eng MagneticVolley+: Magnetic Volley+ :: Deal 4 damage to ALL enemies 2 times.
+[gold]Transmute 2[/gold]: Gain 6 Vigor.
+eng RedCoatFeint: Red Coat Feint :: Apply 1 Weak.
+Apply 1 Vulnerable.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng RedCoatFeint+: Red Coat Feint+ :: Apply 2 Weak.
+Apply 2 Vulnerable.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng PressurePoint: Pressure Point :: Deal 9 damage.
+If you Transmuted this turn, Deal 6 damage.
+eng PressurePoint+: Pressure Point+ :: Deal 12 damage.
+If you Transmuted this turn, Deal 9 damage.
+eng SteelSequence: Steel Sequence :: Deal 5 damage.
+Draw 1 cards.
+[gold]Transmute 1[/gold]: Add 1 [gold]Alchemy Blade[/gold] to your hand.
+eng SteelSequence+: Steel Sequence+ :: Deal 7 damage.
+Draw 1 cards.
+[gold]Transmute 1[/gold]: Add 1 [gold]Alchemy Blade[/gold] to your hand.
+eng ArmamentRack: Armament Rack :: Add 2 [gold]Alchemy Blade[/gold] to your hand.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng ArmamentRack+: Armament Rack+ :: Add 3 [gold]Alchemy Blade[/gold] to your hand.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng Counterweight: Counterweight :: After your first Transmutation each turn, gain 2 Strength this turn.
+eng Counterweight+: Counterweight+ :: After your first Transmutation each turn, gain 3 Strength this turn.
+eng TemperedAutomail: Tempered Automail :: The first time you play a generated Attack each turn, gain 2 Material.
+eng TemperedAutomail+: Tempered Automail+ :: The first time you play a generated Attack each turn, gain 3 Material.
+eng LivingBulwark: Living Bulwark :: Gain 16 Block.
+[gold]Transmute 3[/gold]: Keep your Block at the start of your next turn.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng LivingBulwark+: Living Bulwark+ :: Gain 20 Block.
+[gold]Transmute 3[/gold]: Keep your Block at the start of your next turn.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng StonePillars: Stone Pillars :: Gain 10 Block at the start of your next turn.
+[gold]Transmute 2[/gold]: Gain 6 Block.
+eng StonePillars+: Stone Pillars+ :: Gain 14 Block at the start of your next turn.
+[gold]Transmute 2[/gold]: Gain 8 Block.
+eng RubbleShield: Rubble Shield :: Gain 3 Block.
+Gain 1 Block per Material, counting up to 8 Material.
+eng RubbleShield+: Rubble Shield+ :: Gain 6 Block.
+Gain 1 Block per Material, counting up to 8 Material.
+eng ReinforcedFrame: Reinforced Frame :: After each successful Transmutation, gain 3 Block.
+eng ReinforcedFrame+: Reinforced Frame+ :: After each successful Transmutation, gain 4 Block.
+eng GuardedExchange: Guarded Exchange :: Gain 8 Block.
+[gold]Decompose[/gold] up to 1 other cards in your hand.
+[gold]Transmute 1[/gold]: Draw 1 cards.
+eng GuardedExchange+: Guarded Exchange+ :: Gain 11 Block.
+[gold]Decompose[/gold] up to 1 other cards in your hand.
+[gold]Transmute 1[/gold]: Draw 1 cards.
+eng SeismicReversal: Seismic Reversal :: Deal 8 damage to ALL enemies.
+Gain 8 Block.
+[gold]Transmute 3[/gold]: When you take attack damage, deal 3 damage to the attacker. Removed at the start of your next turn.
+eng SeismicReversal+: Seismic Reversal+ :: Deal 11 damage to ALL enemies.
+Gain 11 Block.
+[gold]Transmute 3[/gold]: When you take attack damage, deal 5 damage to the attacker. Removed at the start of your next turn.
+eng EmergencyRebuild: Emergency Rebuild :: Gain 9 Block.
+Return up to 1 non-Token Attacks or Skills from your Exhaust pile to your hand.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng EmergencyRebuild+: Emergency Rebuild+ :: Gain 12 Block.
+Return up to 1 non-Token Attacks or Skills from your Exhaust pile to your hand.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng FortressBlueprint: Fortress Blueprint :: At the end of your turn, if you have at least 4 Material, gain 9 Block.
+eng FortressBlueprint+: Fortress Blueprint+ :: At the end of your turn, if you have at least 4 Material, gain 12 Block.
+eng EfficientHands: Efficient Hands :: After your first successful Decomposition each turn, gain 1 extra Material.
+eng EfficientHands+: Efficient Hands+ :: After your first successful Decomposition each turn, gain 2 extra Material.
+eng ClosedLoop: Closed Loop :: After your first successful Decomposition each turn, draw 1 cards.
+eng ClosedLoop+: Closed Loop+ :: After your first successful Decomposition each turn, draw 2 cards.
+eng FineSeparation: Fine Separation :: [gold]Decompose[/gold] up to 2 other cards in your hand.
+Gain 1 Material.
+eng FineSeparation+: Fine Separation+ :: [gold]Decompose[/gold] up to 3 other cards in your hand.
+Gain 1 Material.
+eng Reclamation: Reclamation :: Return up to 1 non-Token Attacks or Skills from your Exhaust pile to your hand.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng Reclamation+: Reclamation+ :: Return up to 2 non-Token Attacks or Skills from your Exhaust pile to your hand.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng EquivalentFuel: Equivalent Fuel :: [gold]Transmute 2[/gold]: Gain 1 Energy.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng EquivalentFuel+: Equivalent Fuel+ :: [gold]Transmute 2[/gold]: Gain 2 Energy.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng QuickStudy: Quick Study :: Draw 3 cards.
+[gold]Decompose[/gold] up to 2 other cards in your hand.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng QuickStudy+: Quick Study+ :: Draw 4 cards.
+[gold]Decompose[/gold] up to 2 other cards in your hand.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng BlueprintCache: Blueprint Cache :: Choose 1 times from Stone Lance, Binding Chain and Spanner. Add your choices to your hand.
+eng BlueprintCache+: Blueprint Cache+ :: Choose 2 times from Stone Lance, Binding Chain and Spanner. Add your choices to your hand.
+eng Reforge: Reforge :: [gold]Decompose[/gold] up to 1 other cards in your hand.
+Add 1 [gold]Alchemy Blade[/gold] to your hand.
+Add 1 [gold]Alchemy Buckler[/gold] to your hand.
+[gold]Transmute 2[/gold]: Draw 1 cards.
+eng Reforge+: Reforge+ :: [gold]Decompose[/gold] up to 1 other cards in your hand.
+Add 1 [gold]Alchemy Blade[/gold] to your hand.
+Add 1 [gold]Alchemy Buckler[/gold] to your hand.
+[gold]Transmute 2[/gold]: Draw 1 cards.
+eng MolecularInsight: Molecular Insight :: Draw 2 cards.
+[gold]Transmute 2[/gold]: Gain 1 Energy.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng MolecularInsight+: Molecular Insight+ :: Draw 3 cards.
+[gold]Transmute 2[/gold]: Gain 1 Energy.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng FieldWorkshop: Field Workshop :: After your first successful Transmutation each turn, add 1 Spanners to your hand.
+eng FieldWorkshop+: Field Workshop+ :: After your first successful Transmutation each turn, add 1 Spanners to your hand.
+eng NoCircleNeeded: No Circle Needed :: After your first 2 Transmutations each turn, refund 1 Material, up to the amount spent.
+eng NoCircleNeeded+: No Circle Needed+ :: After your first 2 Transmutations each turn, refund 2 Material, up to the amount spent.
+eng ForbiddenExchange: Forbidden Exchange :: Lose 6 HP.
+Gain 6 Material.
+Gain 1 Energy.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng ForbiddenExchange+: Forbidden Exchange+ :: Lose 4 HP.
+Gain 6 Material.
+Gain 1 Energy.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng PhilosophersRefusal: Refuse the Stone :: For every 8 Material spent on Transmutation, draw 1 card and gain 4 Block.
+eng PhilosophersRefusal+: Refuse the Stone+ :: For every 8 Material spent on Transmutation, draw 1 card and gain 6 Block.
+eng FullmetalAlchemist: Fullmetal Alchemist :: Deal 24 damage.
+[gold]Transmute 6[/gold]: Deal 24 damage.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng FullmetalAlchemist+: Fullmetal Alchemist+ :: Deal 32 damage.
+[gold]Transmute 6[/gold]: Deal 32 damage.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng ClapOfCreation: Clap of Creation :: Add 2 [gold]Alchemy Blade[/gold] to your hand.
+Add 2 [gold]Alchemy Buckler[/gold] to your hand.
+Gain 2 Material.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng ClapOfCreation+: Clap of Creation+ :: Add 2 [gold]Alchemy Blade[/gold] to your hand.
+Add 2 [gold]Alchemy Buckler[/gold] to your hand.
+Gain 3 Material.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng UnbrokenPromise: Unbroken Promise :: Gain 20 Block.
+Heal 3 HP.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng UnbrokenPromise+: Unbroken Promise+ :: Gain 26 Block.
+Heal 5 HP.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng BrothersResolve: Brothers Resolve :: Draw 3 cards.
+Gain 8 Block.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng BrothersResolve+: Brothers Resolve+ :: Draw 4 cards.
+Gain 12 Block.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng MasterworkArm: Masterwork Arm :: After each successful Transmutation, gain 2 Vigor.
+eng MasterworkArm+: Masterwork Arm+ :: After each successful Transmutation, gain 3 Vigor.
+eng CityOfStone: City of Stone :: Gain 30 Block.
+Keep your Block at the start of your next turn.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng CityOfStone+: City of Stone+ :: Gain 40 Block.
+Keep your Block at the start of your next turn.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng Earthshaker: Earthshaker :: Deal 20 damage to ALL enemies.
+[gold]Transmute 4[/gold]: Deal 12 damage to ALL enemies.
+eng Earthshaker+: Earthshaker+ :: Deal 27 damage to ALL enemies.
+[gold]Transmute 4[/gold]: Deal 16 damage to ALL enemies.
+eng PerfectReconstruction: Perfect Reconstruction :: Return up to 2 non-Token Attacks or Skills from your Exhaust pile to your hand.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng PerfectReconstruction+: Perfect Reconstruction+ :: Return up to 3 non-Token Attacks or Skills from your Exhaust pile to your hand.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng LawOfConservation: Law of Conservation :: At the end of your turn, if you have no Material, gain 2 Material.
+eng LawOfConservation+: Law of Conservation+ :: At the end of your turn, if you have no Material, gain 3 Material.
+eng AlchemyWithoutSacrifice: Alchemy Without Sacrifice :: At the start of each turn, gain 2 Material.
+eng AlchemyWithoutSacrifice+: Alchemy Without Sacrifice+ :: At the start of each turn, gain 2 Material.
+eng LastTransmutation: Last Transmutation :: Spend ALL Material. Deal 4 damage per Material spent.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng LastTransmutation+: Last Transmutation+ :: Spend ALL Material. Deal 5 damage per Material spent.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng HumanHands: Human Hands :: Once each turn, after you have played both an Attack and a Skill, gain 2 Material.
+eng HumanHands+: Human Hands+ :: Once each turn, after you have played both an Attack and a Skill, gain 3 Material.
+eng NorthernFortress: Northern Fortress :: At the start of your turn, if you Transmuted last turn, gain 6 Block.
+eng NorthernFortress+: Northern Fortress+ :: At the start of your turn, if you Transmuted last turn, gain 9 Block.
+eng AlchemyBlade: Alchemy Blade :: [gold]Ethereal[/gold].
+Deal 5 damage.
+[gold]Ethereal.[/gold]
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng AlchemyBlade+: Alchemy Blade+ :: [gold]Ethereal[/gold].
+Deal 7 damage.
+[gold]Ethereal.[/gold]
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng AlchemyBuckler: Alchemy Buckler :: [gold]Ethereal[/gold].
+Gain 5 Block.
+[gold]Ethereal.[/gold]
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng AlchemyBuckler+: Alchemy Buckler+ :: [gold]Ethereal[/gold].
+Gain 7 Block.
+[gold]Ethereal.[/gold]
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng Spanner: Spanner :: [gold]Ethereal[/gold].
+Gain 3 Vigor.
+Gain 3 Block.
+[gold]Ethereal.[/gold]
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng Spanner+: Spanner+ :: [gold]Ethereal[/gold].
+Gain 4 Vigor.
+Gain 4 Block.
+[gold]Ethereal.[/gold]
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng StoneLance: Stone Lance :: [gold]Ethereal[/gold].
+Deal 12 damage.
+Apply 1 Vulnerable.
+[gold]Ethereal.[/gold]
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng StoneLance+: Stone Lance+ :: [gold]Ethereal[/gold].
+Deal 16 damage.
+Apply 1 Vulnerable.
+[gold]Ethereal.[/gold]
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng BindingChain: Binding Chain :: [gold]Ethereal[/gold].
+Apply 1 Weak.
+Apply 1 Vulnerable.
+[gold]Ethereal.[/gold]
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng BindingChain+: Binding Chain+ :: [gold]Ethereal[/gold].
+Apply 2 Weak.
+Apply 2 Vulnerable.
+[gold]Ethereal.[/gold]
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng ReconstructionDust: Reconstruction Dust :: [gold]Ethereal[/gold].
+Gain 1 Material.
+[gold]Ethereal.[/gold]
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng ReconstructionDust+: Reconstruction Dust+ :: [gold]Ethereal[/gold].
+Gain 2 Material.
+[gold]Ethereal.[/gold]
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng AncientEquation: Ancient Equation :: After your first Transmutation each turn, gain 1 Energy.
+eng AncientEquation+: Ancient Equation+ :: After your first Transmutation each turn, gain 1 Energy.
+eng PeoplesAlchemist: The Peoples Alchemist :: Gain 3 Material.
+ALL players gain 8 Block.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng PeoplesAlchemist+: The Peoples Alchemist+ :: Gain 4 Material.
+ALL players gain 12 Block.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng SharedBlueprint: Shared Blueprint :: Give an ally 10 Block.
+Gain 1 Material.
+eng SharedBlueprint+: Shared Blueprint+ :: Give an ally 14 Block.
+Gain 1 Material.
+eng FieldRepair: Field Repair :: ALL players gain 6 Block.
+eng FieldRepair+: Field Repair+ :: ALL players gain 9 Block.
+eng ExchangeSignal: Exchange Signal :: An ally draws 1 cards.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng ExchangeSignal+: Exchange Signal+ :: An ally draws 2 cards.
+[gold]Exhaust.[/gold]
+[gold]Exhaust[/gold].
+eng BrothersInArms: Brothers in Arms :: Give an ally 5 Vigor.
+Gain 5 Block.
+eng BrothersInArms+: Brothers in Arms+ :: Give an ally 8 Vigor.
+Gain 8 Block.
+zhs AutomailStrike: 机械铠打击 :: 造成6点伤害。
+zhs AutomailStrike+: 机械铠打击+ :: 造成9点伤害。
+zhs StoneGuard: 石壁防御 :: 获得5点格挡。
+zhs StoneGuard+: 石壁防御+ :: 获得8点格挡。
+zhs Deconstruct: 分解 :: [gold]分解[/gold]最多1张其他手牌。
+zhs Deconstruct+: 分解+ :: [gold]分解[/gold]最多2张其他手牌。
+zhs QuickTransmute: 瞬间炼成 :: 造成7点伤害。
+[gold]炼成 1[/gold]：获得5点格挡。
+zhs QuickTransmute+: 瞬间炼成+ :: 造成10点伤害。
+[gold]炼成 1[/gold]：获得7点格挡。
+zhs MetalJab: 钢铁直拳 :: 造成7点伤害。
+获得1材料。
+zhs MetalJab+: 钢铁直拳+ :: 造成10点伤害。
+获得1材料。
+zhs ElbowDrive: 双重肘击 :: 造成5点伤害，共2次。
+zhs ElbowDrive+: 双重肘击+ :: 造成7点伤害，共2次。
+zhs RivetShot: 铆钉射击 :: 造成3点伤害。
+[gold]炼成 1[/gold]：给予1层易伤。
+zhs RivetShot+: 铆钉射击+ :: 造成5点伤害。
+[gold]炼成 1[/gold]：给予2层易伤。
+zhs RecastBlade: 重铸刃锋 :: 造成9点伤害。
+[gold]炼成 2[/gold]：造成6点伤害。
+zhs RecastBlade+: 重铸刃锋+ :: 造成12点伤害。
+[gold]炼成 2[/gold]：造成9点伤害。
+zhs GroundSpike: 地刺 :: 造成8点伤害。
+[gold]炼成 1[/gold]：给予1层虚弱。
+zhs GroundSpike+: 地刺+ :: 造成11点伤害。
+[gold]炼成 1[/gold]：给予2层虚弱。
+zhs SweepingChain: 锁链横扫 :: 对所有敌人造成5点伤害。
+[gold]炼成 2[/gold]：对所有敌人造成4点伤害。
+zhs SweepingChain+: 锁链横扫+ :: 对所有敌人造成8点伤害。
+[gold]炼成 2[/gold]：对所有敌人造成6点伤害。
+zhs JointLock: 关节锁 :: 造成6点伤害。
+给予1层虚弱。
+zhs JointLock+: 关节锁+ :: 造成8点伤害。
+给予2层虚弱。
+zhs MeasuredPunch: 试探一拳 :: 造成7点伤害。
+抽1张牌。
+zhs MeasuredPunch+: 试探一拳+ :: 造成10点伤害。
+抽1张牌。
+zhs SparePlating: 备用装甲 :: 获得6点格挡。
+获得1材料。
+zhs SparePlating+: 备用装甲+ :: 获得9点格挡。
+获得1材料。
+zhs StoneRampart: 石造壁垒 :: 获得8点格挡。
+[gold]炼成 2[/gold]：获得6点格挡。
+zhs StoneRampart+: 石造壁垒+ :: 获得11点格挡。
+[gold]炼成 2[/gold]：获得9点格挡。
+zhs Brace: 稳住重心 :: 获得4点格挡。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs Brace+: 稳住重心+ :: 获得7点格挡。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs Patchwork: 就地修补 :: 获得5点格挡。
+[gold]分解[/gold]最多1张其他手牌。
+zhs Patchwork+: 就地修补+ :: 获得8点格挡。
+[gold]分解[/gold]最多1张其他手牌。
+zhs EmergencyWall: 紧急筑墙 :: 获得14点格挡。
+[gold]炼成 2[/gold]：下回合开始时获得6点格挡。
+zhs EmergencyWall+: 紧急筑墙+ :: 获得18点格挡。
+[gold]炼成 2[/gold]：下回合开始时获得9点格挡。
+zhs ReadTheGrain: 辨识纹理 :: 抽2张牌。
+zhs ReadTheGrain+: 辨识纹理+ :: 抽3张牌。
+zhs ScrapGathering: 搜集废料 :: 获得2材料。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs ScrapGathering+: 搜集废料+ :: 获得3材料。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs BreakDown: 拆解结构 :: [gold]分解[/gold]最多2张其他手牌。
+抽1张牌。
+zhs BreakDown+: 拆解结构+ :: [gold]分解[/gold]最多2张其他手牌。
+抽2张牌。
+zhs ExchangeNotes: 交换笔记 :: 抽2张牌。
+[gold]分解[/gold]最多1张其他手牌。
+zhs ExchangeNotes+: 交换笔记+ :: 抽2张牌。
+[gold]分解[/gold]最多2张其他手牌。
+zhs PocketTools: 随身工具 :: 将1张[gold]维修扳手[/gold]加入手牌。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs PocketTools+: 随身工具+ :: 将2张[gold]维修扳手[/gold]加入手牌。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs TemperedEdge: 淬火刃口 :: 获得6点活力。
+[gold]炼成 1[/gold]：抽1张牌。
+zhs TemperedEdge+: 淬火刃口+ :: 获得9点活力。
+[gold]炼成 1[/gold]：抽1张牌。
+zhs RapidCasting: 快速铸造 :: 将1张[gold]炼成短刃[/gold]加入手牌。
+[gold]炼成 1[/gold]：获得4点格挡。
+zhs RapidCasting+: 快速铸造+ :: 将2张[gold]炼成短刃[/gold]加入手牌。
+[gold]炼成 1[/gold]：获得6点格挡。
+zhs ShieldMold: 盾牌铸模 :: 将1张[gold]炼成圆盾[/gold]加入手牌。
+zhs ShieldMold+: 盾牌铸模+ :: 将2张[gold]炼成圆盾[/gold]加入手牌。
+zhs StoneShard: 石片投掷 :: 造成4点伤害。
+获得1材料。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs StoneShard+: 石片投掷+ :: 造成6点伤害。
+获得1材料。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs GoodFooting: 有利地形 :: 获得6点格挡。
+给予1层虚弱。
+[gold]炼成 1[/gold]：获得3点格挡。
+zhs GoodFooting+: 有利地形+ :: 获得9点格挡。
+给予1层虚弱。
+[gold]炼成 1[/gold]：获得4点格挡。
+zhs SecondThought: 换个思路 :: 抽1张牌。
+[gold]分解[/gold]最多1张其他手牌。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs SecondThought+: 换个思路+ :: 抽2张牌。
+[gold]分解[/gold]最多1张其他手牌。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs AutomailRush: 机械铠连打 :: 造成3点伤害，共3次。
+[gold]炼成 2[/gold]：造成3点伤害，共2次。
+zhs AutomailRush+: 机械铠连打+ :: 造成4点伤害，共3次。
+[gold]炼成 2[/gold]：造成4点伤害，共2次。
+zhs BladeExtension: 延伸刃 :: 造成15点伤害。
+[gold]炼成 3[/gold]：给予2层易伤。
+zhs BladeExtension+: 延伸刃+ :: 造成20点伤害。
+[gold]炼成 3[/gold]：给予2层易伤。
+zhs CrossCounter: 交叉反击 :: 获得8点格挡。
+本回合每次受到攻击伤害，对攻击者造成4点伤害。下个回合开始时失去此效果。
+zhs CrossCounter+: 交叉反击+ :: 获得11点格挡。
+本回合每次受到攻击伤害，对攻击者造成6点伤害。下个回合开始时失去此效果。
+zhs MagneticVolley: 金属弹幕 :: 对所有敌人造成3点伤害，共2次。
+[gold]炼成 2[/gold]：获得4点活力。
+zhs MagneticVolley+: 金属弹幕+ :: 对所有敌人造成4点伤害，共2次。
+[gold]炼成 2[/gold]：获得6点活力。
+zhs RedCoatFeint: 红衣佯攻 :: 给予1层虚弱。
+给予1层易伤。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs RedCoatFeint+: 红衣佯攻+ :: 给予2层虚弱。
+给予2层易伤。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs PressurePoint: 结构弱点 :: 造成9点伤害。
+若本回合已完成炼成，造成6点伤害。
+zhs PressurePoint+: 结构弱点+ :: 造成12点伤害。
+若本回合已完成炼成，造成9点伤害。
+zhs SteelSequence: 钢铁连携 :: 造成5点伤害。
+抽1张牌。
+[gold]炼成 1[/gold]：将1张[gold]炼成短刃[/gold]加入手牌。
+zhs SteelSequence+: 钢铁连携+ :: 造成7点伤害。
+抽1张牌。
+[gold]炼成 1[/gold]：将1张[gold]炼成短刃[/gold]加入手牌。
+zhs ArmamentRack: 临时武库 :: 将2张[gold]炼成短刃[/gold]加入手牌。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs ArmamentRack+: 临时武库+ :: 将3张[gold]炼成短刃[/gold]加入手牌。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs Counterweight: 配重调校 :: 每回合第一次炼成后，获得2点力量，回合结束时失去。
+zhs Counterweight+: 配重调校+ :: 每回合第一次炼成后，获得3点力量，回合结束时失去。
+zhs TemperedAutomail: 淬炼机械铠 :: 每回合第一次打出衍生攻击牌时，获得2材料。
+zhs TemperedAutomail+: 淬炼机械铠+ :: 每回合第一次打出衍生攻击牌时，获得3材料。
+zhs LivingBulwark: 移动堡垒 :: 获得16点格挡。
+[gold]炼成 3[/gold]：下回合开始时保留格挡。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs LivingBulwark+: 移动堡垒+ :: 获得20点格挡。
+[gold]炼成 3[/gold]：下回合开始时保留格挡。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs StonePillars: 支撑石柱 :: 下回合开始时获得10点格挡。
+[gold]炼成 2[/gold]：获得6点格挡。
+zhs StonePillars+: 支撑石柱+ :: 下回合开始时获得14点格挡。
+[gold]炼成 2[/gold]：获得8点格挡。
+zhs RubbleShield: 碎石护盾 :: 获得3点格挡。
+每拥有1材料，获得1点格挡，最多计算8材料。
+zhs RubbleShield+: 碎石护盾+ :: 获得6点格挡。
+每拥有1材料，获得1点格挡，最多计算8材料。
+zhs ReinforcedFrame: 加固骨架 :: 每次成功炼成后，获得3点格挡。
+zhs ReinforcedFrame+: 加固骨架+ :: 每次成功炼成后，获得4点格挡。
+zhs GuardedExchange: 防守交换 :: 获得8点格挡。
+[gold]分解[/gold]最多1张其他手牌。
+[gold]炼成 1[/gold]：抽1张牌。
+zhs GuardedExchange+: 防守交换+ :: 获得11点格挡。
+[gold]分解[/gold]最多1张其他手牌。
+[gold]炼成 1[/gold]：抽1张牌。
+zhs SeismicReversal: 震地逆转 :: 对所有敌人造成8点伤害。
+获得8点格挡。
+[gold]炼成 3[/gold]：本回合每次受到攻击伤害，对攻击者造成3点伤害。下个回合开始时失去此效果。
+zhs SeismicReversal+: 震地逆转+ :: 对所有敌人造成11点伤害。
+获得11点格挡。
+[gold]炼成 3[/gold]：本回合每次受到攻击伤害，对攻击者造成5点伤害。下个回合开始时失去此效果。
+zhs EmergencyRebuild: 紧急重建 :: 获得9点格挡。
+将消耗牌堆中最多1张非衍生攻击牌或技能牌移回手牌。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs EmergencyRebuild+: 紧急重建+ :: 获得12点格挡。
+将消耗牌堆中最多1张非衍生攻击牌或技能牌移回手牌。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs FortressBlueprint: 堡垒蓝图 :: 回合结束时，若至少拥有4材料，获得9点格挡。
+zhs FortressBlueprint+: 堡垒蓝图+ :: 回合结束时，若至少拥有4材料，获得12点格挡。
+zhs EfficientHands: 熟练双手 :: 每回合第一次成功分解时，额外获得1材料。
+zhs EfficientHands+: 熟练双手+ :: 每回合第一次成功分解时，额外获得2材料。
+zhs ClosedLoop: 闭合循环 :: 每回合第一次成功分解后，抽1张牌。
+zhs ClosedLoop+: 闭合循环+ :: 每回合第一次成功分解后，抽2张牌。
+zhs FineSeparation: 精密分离 :: [gold]分解[/gold]最多2张其他手牌。
+获得1材料。
+zhs FineSeparation+: 精密分离+ :: [gold]分解[/gold]最多3张其他手牌。
+获得1材料。
+zhs Reclamation: 废料回收 :: 将消耗牌堆中最多1张非衍生攻击牌或技能牌移回手牌。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs Reclamation+: 废料回收+ :: 将消耗牌堆中最多2张非衍生攻击牌或技能牌移回手牌。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs EquivalentFuel: 等价燃料 :: [gold]炼成 2[/gold]：获得1点能量。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs EquivalentFuel+: 等价燃料+ :: [gold]炼成 2[/gold]：获得2点能量。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs QuickStudy: 瞬时解析 :: 抽3张牌。
+[gold]分解[/gold]最多2张其他手牌。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs QuickStudy+: 瞬时解析+ :: 抽4张牌。
+[gold]分解[/gold]最多2张其他手牌。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs BlueprintCache: 备用方案 :: 从石枪、锁链和扳手中选择1次，将所选牌加入手牌。
+zhs BlueprintCache+: 备用方案+ :: 从石枪、锁链和扳手中选择2次，将所选牌加入手牌。
+zhs Reforge: 拆解再铸 :: [gold]分解[/gold]最多1张其他手牌。
+将1张[gold]炼成短刃[/gold]加入手牌。
+将1张[gold]炼成圆盾[/gold]加入手牌。
+[gold]炼成 2[/gold]：抽1张牌。
+zhs Reforge+: 拆解再铸+ :: [gold]分解[/gold]最多1张其他手牌。
+将1张[gold]炼成短刃[/gold]加入手牌。
+将1张[gold]炼成圆盾[/gold]加入手牌。
+[gold]炼成 2[/gold]：抽1张牌。
+zhs MolecularInsight: 分子洞察 :: 抽2张牌。
+[gold]炼成 2[/gold]：获得1点能量。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs MolecularInsight+: 分子洞察+ :: 抽3张牌。
+[gold]炼成 2[/gold]：获得1点能量。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs FieldWorkshop: 战地工坊 :: 每回合第一次成功炼成后，将1张维修扳手加入手牌。
+zhs FieldWorkshop+: 战地工坊+ :: 每回合第一次成功炼成后，将1张维修扳手加入手牌。
+zhs NoCircleNeeded: 无阵炼成 :: 每回合前2次成功炼成后，返还1材料，最多返还该次炼成的实际消耗。
+zhs NoCircleNeeded+: 无阵炼成+ :: 每回合前2次成功炼成后，返还2材料，最多返还该次炼成的实际消耗。
+zhs ForbiddenExchange: 禁忌交换 :: 失去6点生命。
+获得6材料。
+获得1点能量。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs ForbiddenExchange+: 禁忌交换+ :: 失去4点生命。
+获得6材料。
+获得1点能量。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs PhilosophersRefusal: 拒绝贤者之石 :: 每通过炼成累计消耗8材料，抽1张牌并获得4点格挡。
+zhs PhilosophersRefusal+: 拒绝贤者之石+ :: 每通过炼成累计消耗8材料，抽1张牌并获得6点格挡。
+zhs FullmetalAlchemist: 钢之炼金术师 :: 造成24点伤害。
+[gold]炼成 6[/gold]：造成24点伤害。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs FullmetalAlchemist+: 钢之炼金术师+ :: 造成32点伤害。
+[gold]炼成 6[/gold]：造成32点伤害。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs ClapOfCreation: 合掌创造 :: 将2张[gold]炼成短刃[/gold]加入手牌。
+将2张[gold]炼成圆盾[/gold]加入手牌。
+获得2材料。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs ClapOfCreation+: 合掌创造+ :: 将2张[gold]炼成短刃[/gold]加入手牌。
+将2张[gold]炼成圆盾[/gold]加入手牌。
+获得3材料。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs UnbrokenPromise: 不灭的约定 :: 获得20点格挡。
+回复3点生命。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs UnbrokenPromise+: 不灭的约定+ :: 获得26点格挡。
+回复5点生命。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs BrothersResolve: 兄弟的决意 :: 抽3张牌。
+获得8点格挡。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs BrothersResolve+: 兄弟的决意+ :: 抽4张牌。
+获得12点格挡。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs MasterworkArm: 机械铠杰作 :: 每次成功炼成后，获得2点活力。
+zhs MasterworkArm+: 机械铠杰作+ :: 每次成功炼成后，获得3点活力。
+zhs CityOfStone: 石之城 :: 获得30点格挡。
+下回合开始时保留格挡。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs CityOfStone+: 石之城+ :: 获得40点格挡。
+下回合开始时保留格挡。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs Earthshaker: 大地重构 :: 对所有敌人造成20点伤害。
+[gold]炼成 4[/gold]：对所有敌人造成12点伤害。
+zhs Earthshaker+: 大地重构+ :: 对所有敌人造成27点伤害。
+[gold]炼成 4[/gold]：对所有敌人造成16点伤害。
+zhs PerfectReconstruction: 完美再构筑 :: 将消耗牌堆中最多2张非衍生攻击牌或技能牌移回手牌。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs PerfectReconstruction+: 完美再构筑+ :: 将消耗牌堆中最多3张非衍生攻击牌或技能牌移回手牌。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs LawOfConservation: 守恒定律 :: 回合结束时，若没有材料，获得2材料。
+zhs LawOfConservation+: 守恒定律+ :: 回合结束时，若没有材料，获得3材料。
+zhs AlchemyWithoutSacrifice: 无需牺牲的炼金术 :: 每回合开始时，获得2材料。
+zhs AlchemyWithoutSacrifice+: 无需牺牲的炼金术+ :: 每回合开始时，获得2材料。
+zhs LastTransmutation: 最终炼成 :: 消耗所有材料，每消耗1材料造成4点伤害。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs LastTransmutation+: 最终炼成+ :: 消耗所有材料，每消耗1材料造成5点伤害。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs HumanHands: 人的双手 :: 每回合首次同时满足已打出攻击牌和技能牌时，获得2材料。
+zhs HumanHands+: 人的双手+ :: 每回合首次同时满足已打出攻击牌和技能牌时，获得3材料。
+zhs NorthernFortress: 北方要塞 :: 若你上回合完成过炼成，回合开始时获得6点格挡。
+zhs NorthernFortress+: 北方要塞+ :: 若你上回合完成过炼成，回合开始时获得9点格挡。
+zhs AlchemyBlade: 炼成短刃 :: [gold]虚无[/gold]。
+造成5点伤害。
+[gold]虚无。[/gold]
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs AlchemyBlade+: 炼成短刃+ :: [gold]虚无[/gold]。
+造成7点伤害。
+[gold]虚无。[/gold]
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs AlchemyBuckler: 炼成圆盾 :: [gold]虚无[/gold]。
+获得5点格挡。
+[gold]虚无。[/gold]
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs AlchemyBuckler+: 炼成圆盾+ :: [gold]虚无[/gold]。
+获得7点格挡。
+[gold]虚无。[/gold]
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs Spanner: 维修扳手 :: [gold]虚无[/gold]。
+获得3点活力。
+获得3点格挡。
+[gold]虚无。[/gold]
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs Spanner+: 维修扳手+ :: [gold]虚无[/gold]。
+获得4点活力。
+获得4点格挡。
+[gold]虚无。[/gold]
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs StoneLance: 炼成石枪 :: [gold]虚无[/gold]。
+造成12点伤害。
+给予1层易伤。
+[gold]虚无。[/gold]
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs StoneLance+: 炼成石枪+ :: [gold]虚无[/gold]。
+造成16点伤害。
+给予1层易伤。
+[gold]虚无。[/gold]
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs BindingChain: 束缚锁链 :: [gold]虚无[/gold]。
+给予1层虚弱。
+给予1层易伤。
+[gold]虚无。[/gold]
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs BindingChain+: 束缚锁链+ :: [gold]虚无[/gold]。
+给予2层虚弱。
+给予2层易伤。
+[gold]虚无。[/gold]
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs ReconstructionDust: 重构粉尘 :: [gold]虚无[/gold]。
+获得1材料。
+[gold]虚无。[/gold]
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs ReconstructionDust+: 重构粉尘+ :: [gold]虚无[/gold]。
+获得2材料。
+[gold]虚无。[/gold]
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs AncientEquation: 先古方程 :: 每回合第一次炼成后，获得1点能量。
+zhs AncientEquation+: 先古方程+ :: 每回合第一次炼成后，获得1点能量。
+zhs PeoplesAlchemist: 人民的炼金术师 :: 获得3材料。
+所有玩家获得8点格挡。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs PeoplesAlchemist+: 人民的炼金术师+ :: 获得4材料。
+所有玩家获得12点格挡。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs SharedBlueprint: 共享蓝图 :: 给予一名队友10点格挡。
+获得1材料。
+zhs SharedBlueprint+: 共享蓝图+ :: 给予一名队友14点格挡。
+获得1材料。
+zhs FieldRepair: 协同修缮 :: 所有玩家获得6点格挡。
+zhs FieldRepair+: 协同修缮+ :: 所有玩家获得9点格挡。
+zhs ExchangeSignal: 交换信号 :: 一名队友抽1张牌。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs ExchangeSignal+: 交换信号+ :: 一名队友抽2张牌。
+[gold]消耗。[/gold]
+[gold]消耗[/gold]。
+zhs BrothersInArms: 并肩而战 :: 给予一名队友5点活力。
+获得5点格挡。
+zhs BrothersInArms+: 并肩而战+ :: 给予一名队友8点活力。
+获得8点格挡。

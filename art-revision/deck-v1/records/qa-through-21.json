@@ -1,0 +1,26 @@
+{
+  "reviewed": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "checks": "Viewed each full generated output for scene identity, palette/ink consistency, obvious limb/material errors, and no embedded numbers/text. Card 18 corrected and rechecked.",
+  "delivery": "Images 03–21 shown individually outside-image numbered; 01–02 approved previously. Current PNG 18 is corrected.",
+  "gameAssetsChanged": false
+}

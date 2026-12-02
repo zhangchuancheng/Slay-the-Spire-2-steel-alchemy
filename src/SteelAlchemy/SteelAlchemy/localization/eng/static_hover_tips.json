@@ -1,0 +1,6 @@
+{
+  "STEELALCHEMY_DECOMPOSE.title": "Decompose",
+  "STEELALCHEMY_DECOMPOSE.description": "Choose other non-Token Attacks or Skills in hand and Exhaust them. Gain 1 Material each. Optional. Other Exhaust effects do not count. Material caps at 12; you may still Decompose at the cap.",
+  "STEELALCHEMY_TRANSMUTE.title": "Transmute",
+  "STEELALCHEMY_TRANSMUTE.description": "Resolve the base effects first. If you have enough Material, automatically spend the stated amount for the bonus effects. Otherwise, resolve only the base effects."
+}

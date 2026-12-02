@@ -1,0 +1,16 @@
+{
+  "STEELALCHEMY-EDWARD.title": "爱德华",
+  "STEELALCHEMY-EDWARD.titleObject": "爱德华",
+  "STEELALCHEMY-EDWARD.description": "钢之炼金术师。\n分解手牌积攒材料，炼成武器与防壁，寻找自己的等价交换。",
+  "STEELALCHEMY-EDWARD.pronounObject": "他",
+  "STEELALCHEMY-EDWARD.pronounSubject": "他",
+  "STEELALCHEMY-EDWARD.pronounPossessive": "他的",
+  "STEELALCHEMY-EDWARD.possessiveAdjective": "他的",
+  "STEELALCHEMY-EDWARD.aromaPrinciple": "钢铁与粉笔",
+  "STEELALCHEMY-EDWARD.banter.alive.endTurnPing": "我的准备完成了。",
+  "STEELALCHEMY-EDWARD.banter.dead.endTurnPing": "还没结束……",
+  "STEELALCHEMY-EDWARD.eventDeathPrevention": "用最后的材料撑住了！",
+  "STEELALCHEMY-EDWARD.goldMonologue": "旅费可不能乱花。",
+  "STEELALCHEMY-EDWARD.cardsModifierTitle": "爱德华的卡牌",
+  "STEELALCHEMY-EDWARD.cardsModifierDescription": "使用爱德华的卡牌。"
+}

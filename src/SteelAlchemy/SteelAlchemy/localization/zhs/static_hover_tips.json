@@ -1,0 +1,6 @@
+{
+  "STEELALCHEMY_DECOMPOSE.title": "分解",
+  "STEELALCHEMY_DECOMPOSE.description": "选择其他攻击牌或技能牌并消耗，每张获得1材料。可以取消。衍生牌不可分解；其他消耗效果不算分解。材料上限12，满额时仍可分解。",
+  "STEELALCHEMY_TRANSMUTE.title": "炼成",
+  "STEELALCHEMY_TRANSMUTE.description": "先结算基础效果。材料足够时自动支付所需材料，结算额外效果；不足时只结算基础效果。"
+}

@@ -1,0 +1,10 @@
+Complete-flow test (AutoSlay assisted; not balance evidence):
+18:02:15.751 [INFO] [AutoSlay] Action: Victory! Run completed and returned to main menu
+18:02:15.752 [INFO] [AutoSlay] Run summary: outcome=victory, mode=Standard, character=CHARACTER.STEELALCHEMY-EDWARD, act=3/3, floor=48
+18:02:15.766 [INFO] [AutoSlay] Run completed successfully with seed=EDWARD-FIRST-01
+
+Saved-game / death-state test (headless):
+Actual top-bar icon=(64, 64); merchant ready/animation invoked; real saved Edward run reconstructed; returned to main menu and continued the saved combat; death result screen appeared. Inspect captured PNG separately.
+
+Mechanics matrix:
+366 assertions passed. Real combat API; QA-only controlled setup. Multiplayer network and long-run balance are not covered.
